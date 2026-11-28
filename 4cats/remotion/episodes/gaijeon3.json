@@ -1,0 +1,19 @@
+{
+  "number": 3,
+  "labelAr": "حلقة خاصة",
+  "labelKo": "외전",
+  "titleAr": "صورة لطيفة واحدة فقط!",
+  "titleKo": "귀여운 사진 딱 한 장만!",
+  "video": "episodes/gaijeon3.mp4",
+  "videoSeconds": 10.125,
+  "opening": "card",
+  "ending": true,
+  "nextTeaserAr": "",
+  "nextTeaserKo": "",
+  "subtitles": { "bottom": 1340, "showSpeaker": false, "showTranslation": true },
+  "cues": [
+    { "from": 0.05, "to": 10.1, "speaker": "zouitina",
+      "text": "عندما تحاول التقاط صورة لطيفة واحدة فقط…",
+      "translation": "귀여운 사진 딱 한 장 찍으려는데…" }
+  ]
+}

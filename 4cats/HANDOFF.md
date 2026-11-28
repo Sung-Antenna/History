@@ -316,3 +316,7 @@ Manus 프롬프트용 영어 묘사:
 
 ### ✅ 18화 «حبيبة والسبا الكوري!» / 하비바와 한국 찜질방! (완성)
 프롬프트 `prompts/ep18_spa.txt`, 참조 `reference/ep18_trio.png`, 자막 `remotion/episodes/ep18.json`(표준 아랍어+한국어), 화자 `brother`(أخو كيم / 큰형) 추가. 남은 흠: 0~2초 안내 데스크 위 현판에 엉터리 한자.
+
+### ✅ 외전 3 «صورة لطيفة واحدة فقط!» / 귀여운 사진 딱 한 장만! (완성, 10초)
+프롬프트 `prompts/gaijeon3_selfie.txt`, 스토리보드 `reference/gaijeon3_selfie_storyboard.png`(5컷, 4번째 컷은 1번째 컷의 웃는 주이티나를 합성). Manus가 가로 스토리보드를 보고 영상을 90도 눕혀서 만듦 → 바로 세우고(transpose=2) 세로 화면 가운데에 놓고 위아래는 흐린 배경으로 채움(`public/episodes/gaijeon3.mp4`, 원본 `gaijeon3_original.mp4`). 밈 자막은 위쪽 여백에.
+교훈: 가로로 긴 스토리보드를 첨부하면 Manus가 영상을 눕혀 만들 수 있음 → 프롬프트에 "the video must be upright, do not rotate"를 넣거나 스토리보드를 세로로 배치.
