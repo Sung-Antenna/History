@@ -1,0 +1,56 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the four family characters' faces, hair, outfits, colors and sizes EXACTLY in every shot. From left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), KIM (black gat hat, blue hanbok). IGNORE the small robot and the background: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Dramatic, proud, funny. Carries her shiny silver Moroccan teapot in her bag.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks.
+- BLUE = KIM: adult male orange tabby cat, forehead stripes, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon, beige baggy trousers, white socks, black shoes. NO baseball cap, NO navy jacket, NO necklace. He NEVER speaks.
+- STREET VENDORS (background only, never speak): adult cats with GRAY, WHITE or BLACK fur (no orange fur, no glasses), in aprons.
+All four family members are ADULTS of about the same height (Kim slightly taller). Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 4 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 4.1-5.9s   — HABIBA (red), close-up
+3) 8.1-9.9s   — HABIBA (red), close-up
+4) 11.5-14.3s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — a lively Korean street food market at night: colorful food stalls with warm light bulbs, sizzling grills, steaming pots, big trays of bright red tteokbokki (spicy rice cakes). NO signs, NO menus, NO letters, NO numbers, NO logos anywhere (stall signs are blank or decorated only with patterns). Background vendors make no intelligible speech, only soft market ambience.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) in the market; behind her, blurred, Habiba, Zouitina and Kim look excitedly at the food stalls.
+0.2-2.9s — CHAKILITA, cheerful, to the camera:
+"KHREJ-na nt-DEW-wqu MA-kla SHA-ri' f-KOR-ya... w MA-ma qer-RAT t-teh-DDA l-FEL-fla!"
+[meaning: We went out to taste Korean street food... and Mom decided to challenge the hot pepper!]
+
+SHOT 2 — 3.0-4.0s — WIDE, NO dialogue: Habiba walks proudly to a stall with a huge tray of very red, very spicy tteokbokki and points at it. Kim and Zouitina follow, curious.
+
+SHOT 3 — 4.0-6.0s — CLOSE-UP of HABIBA (red) alone, chin up, fearless:
+4.1-5.9s — HABIBA: "'TEE-ni HAD l-FEL-fla l-ku-REE-ya... MAL-ha GHA-di t-KHLE'-ni?!"
+[meaning: Give me this Korean hot pepper... as if it's going to scare me?!]
+
+SHOT 4 — 6.0-8.0s — WIDE, NO dialogue: Habiba takes a huge bite of red tteokbokki. For one second she pretends she is perfectly fine. Then her eyes go wide, her cheeks turn bright red, sweat drips down, and a funny cartoon puff of steam shoots out of her ears. Kim and Zouitina stare in shock.
+
+SHOT 5 — 8.0-10.0s — CLOSE-UP of HABIBA (red) alone, face red, waving both paws in front of her mouth:
+8.1-9.9s — HABIBA: "AAAA! HA-di MA-shi FEL-fla... HA-di 'A-fya!"
+[meaning: Aaah! This isn't pepper... this is FIRE!]
+
+SHOT 6 — 10.0-11.4s — WIDE, NO dialogue: Habiba frantically pulls her shiny silver Moroccan teapot, fresh mint and a small tea glass out of her bag, pours mint tea and gulps it down. Kim and Zouitina watch in disbelief.
+
+SHOT 7 — 11.4-14.4s — CLOSE-UP of CHAKILITA (pink) alone, calm and sarcastic, to the camera:
+11.5-14.3s — CHAKILITA: "DKHLAT l-ta-HAD-di HAM-la RAS-ha... w KHERJAT HAM-la l-BRRAD b-HAL TAWQ n-na-JAT!"
+[meaning: She went into the challenge with her head held high... and came out holding the teapot like a life buoy!]
+
+SHOT 8 — 14.4-15.0s — CLOSE-UP of HABIBA (red), mouth closed, hugging her silver teapot tightly to her chest like a life-saver, cheeks still red; Kim and Zouitina blurred behind her, staring. Funny musical sting and abrupt cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, smooth camera, expressive faces, funny visual reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina and Kim never speak. The vendors never speak. Only the 4 lines above, no extra dialogue.
