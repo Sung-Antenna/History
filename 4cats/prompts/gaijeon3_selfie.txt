@@ -1,0 +1,28 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT COMEDY: nobody speaks any words. Only giggles, a "hmph", screams, camera-shutter sounds, robot beeps and playful music.
+
+STORYBOARD: the attached image is a STORYBOARD of 5 panels, from TOP to BOTTOM = SHOT 1 to SHOT 5. Copy the characters, their faces, outfits, colors, the background (golden sunset over a harbor with boats, a stone quay, green bushes, a mosaic pillar on the right) and especially each panel's FACIAL EXPRESSIONS exactly. The colorful little cartoon marks around the heads in the storyboard (anger mark, exclamation marks, sweat drops, lines) are NOT drawn in the video. The white lines between panels are NOT part of the video.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA (LEFT): adult female orange cat, big curly bright orange-red hair, golden-brown eyes, emerald-green kaftan with gold embroidery. She holds the phone and takes the selfie.
+- THE ROBOT (CENTER): small, cute white robot with a black face screen and glowing BLUE eyes, a colorful star on its chest. It only beeps.
+- KIM (RIGHT): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a long colorful bead strap, blue hanbok jacket. The gat stays on his head.
+
+CAMERA: it IS Zouitina's phone front camera (a selfie). Vertical 9:16, close framing on the three faces side by side, the same framing in every shot, Zouitina's arm reaching toward the camera on the left. A small, natural selfie shake.
+
+SHOT LIST (each shot is exactly one storyboard panel, 2 seconds each):
+
+SHOT 1 — 0.0-2.0s (panel 1): Zouitina smiles sweetly to take ONE cute photo. The robot smiles happily. Kim ruins it: he sticks out his tongue and crosses his eyes, making a silly face. Shutter click.
+
+SHOT 2 — 2.0-4.0s (panel 2): Zouitina turns to Kim, frowning, and points her finger at him with a sharp "hmph!". Kim freezes, eyes wide, caught. The robot covers its mouth, nervous.
+
+SHOT 3 — 4.0-6.0s (panel 3): Perfect moment: all three smile together, eyes closed with happiness, paws near their chins. Shutter click and a cute sparkle sound.
+
+SHOT 4 — 6.0-8.0s (panel 4): Suddenly Kim and the robot open their mouths wide and roar like lions, paws up like claws, while Zouitina, not noticing, keeps smiling sweetly at the camera. Shutter click.
+
+SHOT 5 — 8.0-10.0s (panel 5): Zouitina gives up and joins them: all three roar together with wide-open mouths and claws up, the robot's eyes become ">  <", a big happy chaos. Final shutter click and freeze on this last image with a short comic musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, bright golden sunset light, fast comic timing, expressive faces. No subtitles, captions, titles, logos, watermarks, usernames or on-screen text anywhere, and no phone screen interface.
