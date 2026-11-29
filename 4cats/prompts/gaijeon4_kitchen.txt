@@ -1,0 +1,30 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT COMEDY: nobody speaks any words. Only kitchen sounds (chopping, running water, splashes, clinking), robot beeps, small reaction sounds and light playful music.
+
+REFERENCE: the attached picture shows the characters AND the location. Copy the three characters (faces, hair, outfits, colors, sizes) and the Moroccan kitchen exactly. The little yellow "!!!" marks above the robot are NOT drawn in the video. The picture's moment is used in SHOT 3.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA (LEFT, at the cutting board): adult female orange cat, big curly bright orange-red hair, golden-brown eyes, emerald-green kaftan with gold embroidery and a gold belt. Calm, focused, a skilled cook.
+- THE ROBOT (CENTER): small cute white robot with a black face screen and glowing BLUE eyes, a colorful star on its chest. It only beeps.
+- KIM (RIGHT, at the sink): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a long colorful bead strap, royal-blue hanbok jacket with a red sash. The gat stays on his head. Eager to help, but clumsy.
+
+LOCATION: ONE place — the bright Moroccan home kitchen from the picture: blue-and-white zellige tile wall with an arch, brass lantern, shelves with plants and copper pots, a granite counter with a wooden cutting board, a bowl of tomatoes, fresh parsley and a sink with a golden faucet. NO text, letters, numbers or logos anywhere.
+
+CAMERA: front-facing, steady, medium-wide shot showing all three at the counter, like the picture. Small gentle push-ins only where written.
+
+SHOT LIST:
+
+0.0-2.5s — Zouitina calmly and expertly slices carrots on the cutting board, perfect even slices, a proud little smile. Kim walks in from the right, rolls up his sleeves with a confident face, and gives her a thumbs-up: "I'll help!" (no words, only the gesture).
+
+2.5-5.0s — Kim goes to the sink and starts washing a blue-and-white tea glass. He scrubs too hard: soap foam grows bigger and bigger, he turns the golden faucet the wrong way and the water sprays wildly. The robot turns its head toward him, eyes widening.
+
+5.0-7.0s — The moment of the picture: water splashes everywhere, Kim stares in panic with his mouth open, the robot covers its face screen with both hands in shock, while Zouitina keeps cutting carrots with a calm, slightly annoyed side-glance at Kim, not stopping.
+
+7.0-8.8s — Zouitina, without a word, puts down the knife, reaches over and turns the faucet off with one calm click. Silence. Kim stands frozen, dripping wet, foam on his gat. The robot slowly peeks between its fingers.
+
+8.8-10.0s — Zouitina gently places a towel on Kim's head and pats it twice with a tender, patient smile; Kim smiles shyly. The robot gives a happy beep, its eyes turn into smiling half-moons. Hold this last image with a short comic musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm bright kitchen light, fast comic timing, expressive faces, water and foam animated in a cartoon way (no real danger). No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
