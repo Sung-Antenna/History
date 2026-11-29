@@ -324,3 +324,6 @@ Manus 프롬프트용 영어 묘사:
 ### ✅ 19화 «حبيبة تحدّات الفلفلة الكورية!» / 하비바, 한국 매운맛에 도전하다! (완성)
 프롬프트 `prompts/ep19_spicy.txt` — **다리자 발음이 가장 잘 나온 회차**. 이 방식을 `4cats/PROMPT_GUIDE.md`에 템플릿으로 정리함(앞으로 모든 프롬프트는 이 가이드를 따른다).
 남은 흠: 6~11초 시장 간판에 엉터리 한글.
+
+### ✅ 외전 4 «صوت السكّين» / 칼질 소리 (완성, 12.3초)
+프롬프트 `prompts/gaijeon4_kitchen.txt`, 참조 `reference/gaijeon4_kitchen.png`, 편집 `remotion/episodes/gaijeon4.json`(위쪽 밈 자막만).

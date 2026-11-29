@@ -1,0 +1,19 @@
+{
+  "number": 4,
+  "labelAr": "حلقة خاصة",
+  "labelKo": "외전",
+  "titleAr": "صوت السكّين",
+  "titleKo": "칼질 소리",
+  "video": "episodes/gaijeon4.mp4",
+  "videoSeconds": 12.25,
+  "opening": "card",
+  "ending": true,
+  "nextTeaserAr": "",
+  "nextTeaserKo": "",
+  "subtitles": { "bottom": 1500, "showSpeaker": false, "showTranslation": true },
+  "cues": [
+    { "from": 0.05, "to": 12.2, "speaker": "zouitina",
+      "text": "عندما تتكلّم زوجتك بالسكّين…",
+      "translation": "아내가 칼질로 말할 때…" }
+  ]
+}
