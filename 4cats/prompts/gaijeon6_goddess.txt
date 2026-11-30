@@ -1,0 +1,32 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+STORYBOARD: the attached image is a 2x2 STORYBOARD of 4 panels: TOP-LEFT = SHOT 1, TOP-RIGHT = SHOT 2, BOTTOM-LEFT = SHOT 3, BOTTOM-RIGHT = SHOT 4. Copy the two characters, the robot, the background and each panel's facial expressions exactly. The speech bubbles and their words are NOT drawn in the video: those words are SPOKEN instead. The white lines between panels are NOT part of the video. The video is upright and vertical; do not rotate it.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA (LEFT): adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, a long emerald-green kaftan dress with gold embroidery, all dressed up and elegant.
+- KIM (RIGHT): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a long colorful bead strap, royal-blue hanbok jacket with a red sash. The gat stays on his head.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps.
+
+LOCATION: ONE place — a scenic lookout deck on Namsan mountain in Seoul at about 6 pm: N Seoul Tower on the hilltop behind them, the city below, a glowing pink-orange sunset sky, a wooden railing, green trees and pink azalea flowers. NO text, letters, numbers or logos anywhere.
+
+SOUND: soft romantic music. The ONLY spoken words are Kim's "Nice! Beautiful~!" and Zouitina's "Again?". Otherwise only a cartoon "boing" heartbeat, a tiny drool drip sound, robot beeps and a happy "aww" giggle.
+
+CAMERA: front-facing, steady medium shot of the two side by side, like the storyboard, vertical 9:16.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.5s (top-left panel): Zouitina stands elegantly, all dressed up, with a sweet little smile. Kim looks at her, raises his paw with a big cheerful grin and says loudly, with clear lip-sync:
+KIM: "Nice! Beautiful~!"
+Zouitina's mouth stays closed.
+
+SHOT 2 — 2.5-5.0s (top-right panel): Zouitina crosses her arms, half-closes her eyes and gives a bored, unimpressed look, as if she has heard it a hundred times, and says flatly, with clear lip-sync:
+ZOUITINA: "Again?"
+Kim's mouth stays closed; he blinks, surprised.
+
+SHOT 3 — 5.0-7.5s (bottom-left panel): The real reaction: Kim FREEZES completely, jaw dropped wide open, eyes bulging out like big round balls, a long drop of drool hanging from his mouth, little pink hearts and sparkles floating around his head, totally speechless, as if he has just seen the goddess of his dreams. He does not say a word. Zouitina glances at him, surprised. The robot rolls in quickly and catches the drool with a tiny tissue, beeping.
+
+SHOT 4 — 7.5-10.0s (bottom-right panel): Zouitina is delighted by this reaction: she smiles with closed happy eyes, giggles "aww", hugs Kim's arm and lovingly strokes his cheek; Kim melts with a blissful smile. Pink hearts float above them. The robot, next to them, gives a thumbs-up, its eyes turning into happy half-moons. Hold this last image with a sweet musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm sunset light, fast comic timing, very expressive faces. No subtitles, captions, speech bubbles, titles, logos, watermarks or on-screen text anywhere.
