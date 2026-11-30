@@ -58,3 +58,7 @@ HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin
 - 오프닝/엔딩: `remotion/episodes/epN.json` 만들고 `npm run render:ep -- episodes/epN.json`.
 - 외전: `labelAr: "حلقة خاصة"`, `labelKo: "외전"`.
 - 인물이 바뀌는 구간·엉뚱한 입 움직임은 해당 구간을 정지 화면/클로즈업 크롭으로 교체(9·10·16화).
+
+## 9. 표준 아랍어(푸스하) 회차 (20화부터 선택)
+- 다리자 대신 표준 아랍어로 할 때 HOW TO SPEAK 문단을 "Speak clear, natural MODERN STANDARD ARABIC (Fusha) — NOT Moroccan Darija, NOT Egyptian, Levantine or Gulf"로 바꾼다. 나머지 규칙(로마자만, ' = ain, 대문자 강세, 순서 뒤집지 말 것)은 동일. 예시 `prompts/ep20_robot_strike.txt`.
+- 로마자에 ḥ ḍ ʿ 같은 특수 부호 대신 ASCII(h, dh, ')를 쓴다.

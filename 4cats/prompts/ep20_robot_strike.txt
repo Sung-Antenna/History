@@ -1,0 +1,61 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the four family characters AND the small robot exactly (faces, hair, outfits, colors, sizes) in every shot. From left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), the ROBOT (small white robot on wheels), KIM (black gat hat, blue hanbok). IGNORE the outdoor background.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Dramatic, bossy, funny; holds her shiny silver Moroccan teapot.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks; she only tries not to laugh.
+- BLUE = KIM: adult male orange tabby cat, forehead stripes, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon, beige baggy trousers. NO baseball cap, NO necklace. He speaks ONLY ONE line, in Korean.
+- THE ROBOT: small round white-and-teal household robot on wheels, black face screen with glowing eyes (BLUE = happy, ORANGE = tired, RED = overloaded), a Moroccan zellige star on its chest, two small arms. It NEVER speaks: only beeps, mechanical whirs and an error sound.
+All family members are ADULTS of about the same height (Kim slightly taller). Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker. The wide shots have NO dialogue at all; everyone keeps their mouth closed there.
+
+SPEAKING ORDER (exactly 5 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 4.1-5.7s   — KIM (blue), close-up
+3) 5.9-7.5s   — HABIBA (red), close-up
+4) 9.1-10.5s  — HABIBA (red), close-up
+5) 12.1-14.6s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — a bright modern Korean apartment living room with Moroccan touches: a low sofa with Moroccan cushions, a brass lantern, a patterned rug, a small low table with a tea tray. Warm, colorful light. NO text, letters, numbers or logos anywhere.
+
+HOW TO SPEAK (Modern Standard Arabic): the Arabic lines are written in Latin letters exactly as they must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain"; "kh", "gh", "dh", "th" are Arabic sounds. Speak clear, natural MODERN STANDARD ARABIC (Fusha) — NOT Moroccan Darija, NOT Egyptian, Levantine or Gulf. Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Slightly slow and very clear. The Korean line is written in Korean with its pronunciation. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink); behind her, blurred, Kim proudly presents the little robot to the family.
+0.2-2.9s — CHAKILITA, to the camera, amused:
+"Kim AH-da-ra ro-BOO-tan yu-SAA-'i-du fil-MAN-zil... LAA-kin-na UM-mee sa-tas-TAGH-il-lu-hu bi-ta-REE-qa-ti-ha!"
+[meaning: Kim brought a robot to help at home... but my mother will exploit it her own way!]
+
+SHOT 2 — 3.0-4.0s — WIDE, NO dialogue: the robot rolls forward, waves its little arms, happy BLUE eyes, cheerful beeps. Habiba, Zouitina and Chakilita watch.
+
+SHOT 3 — 4.0-5.8s — CLOSE-UP of KIM (blue) alone, proud, pointing at the robot:
+4.1-5.7s — KIM: "집안일을 도와주는 로봇이에요!"
+[pronounced: ji-ban-i-reul do-wa-ju-neun ro-bo-si-e-yo!]
+
+SHOT 4 — 5.8-7.6s — CLOSE-UP of HABIBA (red) alone, raising one finger like a queen giving orders:
+5.9-7.5s — HABIBA: "ha-SA-nan! AW-wa-lan, AH-dir LEE ash-SHAAY!"
+[meaning: Fine! First, bring me the tea!]
+
+SHOT 5 — 7.6-9.0s — WIDE, NO dialogue, fast funny montage: the robot zooms away and back with the silver teapot and a tea glass and serves Habiba; she immediately hands it a bowl of cumin and paprika, and the robot grinds the spices fast with its little arms (whirring sound). Its eyes turn from BLUE to ORANGE.
+
+SHOT 6 — 9.0-10.6s — CLOSE-UP of HABIBA (red) alone, relaxing on the sofa with her tea glass, putting her feet forward:
+9.1-10.5s — HABIBA: "wa-IT-han at-ta-WAA-bil... wa-DAL-lik qa-da-MAY-ya AY-dan!"
+[meaning: And grind the spices... and massage my feet too!]
+
+SHOT 7 — 10.6-12.0s — WIDE, NO dialogue: the robot massages Habiba's feet; its arms tremble, its wheels shake, its eyes flash RED. Funny robotic ERROR sound. It freezes, raises both arms in protest, then shuts down and sits motionless with blinking red eyes. Habiba waves her paw in front of its face, confused. Kim covers his face, embarrassed; Zouitina presses her lips together, trying not to laugh.
+
+SHOT 8 — 12.0-14.7s — CLOSE-UP of CHAKILITA (pink) alone, sarcastic, to the camera:
+12.1-14.6s — CHAKILITA: "hal AH-dar-ta-hu lil-'A-mal... am lit-ta-FAA-wudh 'a-LAA hu-QOO-qih?!"
+[meaning: Did you bring it to work... or to negotiate its rights?!]
+
+SHOT 9 — 14.7-15.0s — WIDE, NO dialogue: Habiba shocked, hugging her teapot; Kim embarrassed; Zouitina holding back a laugh; the robot frozen with angry red eyes. Funny dramatic musical sting and abrupt cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, fast comic timing, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Modern Standard Arabic only. Kim speaks Korean only (one line). Zouitina never speaks. The robot never speaks, it only beeps. Only the 5 lines above, no extra dialogue.
