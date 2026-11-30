@@ -1,0 +1,51 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the four family characters' faces, hair, outfits, colors and sizes EXACTLY in every shot. From left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), KIM (black gat hat, blue hanbok). IGNORE the small robot and the background: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Confident, dramatic, funny; carries her shiny silver Moroccan teapot.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks.
+- BLUE = KIM: adult male orange tabby cat, forehead stripes, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon, beige baggy trousers. NO baseball cap, NO necklace. He NEVER speaks.
+- KOREAN CHEFS AND THREE JUDGES (never speak): adult cats with GRAY, WHITE or BLACK fur (no orange fur, no glasses), in white chef uniforms and tall chef hats; serious, then comically shocked.
+All four family members are ADULTS of about the same height (Kim slightly taller). Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker. The wide shots have NO dialogue at all; everyone keeps their mouth closed there.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 4.3-6.5s   — HABIBA (red), close-up
+3) 11.9-14.6s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — a spectacular Korean TV cooking competition studio: shiny steel cooking stations, colorful stage lights, steam, elegant Korean dishes, a judges' table with three judges. All screens, banners and the set are BLANK or decorated only with patterns and lights: NO text, letters, numbers or logos anywhere.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music low under the dialogue. The chefs and judges make no intelligible speech.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) in the studio; behind her, blurred, the family looks around in wonder and Habiba walks toward an empty cooking station.
+0.2-2.9s — CHAKILITA, amused, to the camera:
+"DKHEL-na nt-FER-ju f-mu-SA-ba-qat t-TABKH... w MA-ma qer-RAT t-SHA-rek!"
+[meaning: We went in to watch the cooking competition... and Mom decided to take part!]
+
+SHOT 2 — 3.0-4.2s — WIDE, NO dialogue: Habiba stands at the empty station and pulls out of her bag jars of cumin, paprika and coriander, green olives and preserved lemons. A Korean chef at the next station turns and stares in horror.
+
+SHOT 3 — 4.2-6.6s — CLOSE-UP of HABIBA (red) alone, looking at the chef's plain dish, unimpressed, one eyebrow up:
+4.3-6.5s — HABIBA: "WASH HA-da TABKH WLA GHIR l-FEL-fla? FEEN t-TWA-bel?!"
+[meaning: Is this cooking or just hot pepper? Where are the spices?!]
+
+SHOT 4 — 6.6-10.6s — WIDE, NO dialogue, fast and funny: Habiba pours huge amounts of Moroccan spices and olives into her pan, stirs dramatically, then tosses everything high into the air and catches it perfectly in the pan; a little puff of smoke rises. Kim and Zouitina stare in disbelief from the side; the Korean chef's eyes go wide. Habiba proudly sets her steaming dish on the judges' table.
+
+SHOT 5 — 10.6-11.8s — WIDE, NO dialogue: the three judges cautiously taste... their eyes pop wide open; one judge starts eating fast and happily, the other chefs gasp.
+
+SHOT 6 — 11.8-14.7s — CLOSE-UP of CHAKILITA (pink) alone, calm and sarcastic, to the camera:
+11.9-14.6s — CHAKILITA: "DKHLAT t-NA-fes l-ku-ri-YEEN... w KHERJAT kat-'AL-lem l-LAJ-na t-TABKH l-magh-RI-bi!"
+[meaning: She went in to compete with the Koreans... and came out teaching the jury Moroccan cooking!]
+
+SHOT 7 — 14.7-15.0s — WIDE, NO dialogue: Habiba proudly raises her silver Moroccan teapot like a trophy; the judges wave their empty bowls asking for more. Funny musical sting and abrupt cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, smooth camera, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina and Kim never speak. The chefs and judges never speak. Only the 3 lines above, no extra dialogue.
