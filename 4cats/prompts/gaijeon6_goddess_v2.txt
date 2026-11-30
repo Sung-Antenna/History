@@ -1,0 +1,38 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files.
+
+ONE CONTINUOUS SHOT: the whole video is a single, continuous, dynamic camera take with NO cuts and NO separate panels. The camera moves smoothly and follows the action (gentle push-ins, a quick whip toward Kim's face at the big reaction). Fast, lively comic timing.
+
+REFERENCE: the attached image is a CHARACTER and LOCATION REFERENCE (a 2x2 grid of pictures). Copy the characters, the robot and the Namsan sunset background exactly. It is NOT a shot list: do NOT split the video into panels. The speech bubbles and their words are NOT drawn in the video. The video is upright and vertical; do not rotate it.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a long colorful bead strap, royal-blue hanbok jacket with a red sash. The gat stays on his head.
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, a long emerald-green kaftan dress with gold embroidery, all dressed up and elegant.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps.
+
+LOCATION: ONE place — a lookout deck on Namsan mountain in Seoul at about 6 pm: N Seoul Tower on the hilltop, the city below, a glowing pink-orange sunset sky, a wooden railing, green trees and pink azalea flowers. NO text, letters, numbers or logos anywhere.
+
+SOUND: soft romantic music that stops for comic beats. The ONLY spoken words are: Kim "Oh~ beautiful~", Zouitina "Ege?" and Zouitina "Okay, okay~". Otherwise only a whoosh when Kim turns, a cartoon "BOING!" heartbeat, a tiny drool drip, robot beeps and a happy giggle.
+
+ACTION (one continuous take):
+
+0.0-2.0s — Kim stands at the wooden railing with his back to the camera, admiring N Seoul Tower in the sunset, paws behind his back, swaying happily. The camera slowly pushes in from behind him.
+
+2.0-3.5s — Kim casually turns his head and looks back over his shoulder. He notices Zouitina standing behind him, all dressed up. He smiles politely and says lightly, with clear lip-sync:
+KIM: "Oh~ beautiful~"
+Zouitina's mouth stays closed.
+
+3.5-5.0s — Zouitina crosses her arms, half-closes her eyes and says flatly, unimpressed, with clear lip-sync:
+ZOUITINA: "Ege?"
+(a short Korean "that's it?" sound, pronounced "eh-geh?"). Kim's mouth stays closed.
+
+5.0-6.0s — Kim calmly turns his head back toward N Seoul Tower... then a DOUBLE TAKE: he whips around fast (whoosh!) to look at Zouitina again, as if he is seeing her for the very first time.
+
+6.0-8.0s — THE BIG REACTION (the camera rushes in close on Kim's face): his jaw drops wide open, his eyes bulge out like huge round balls, a long drop of drool falls from his mouth, his gat pops up a little, pink hearts and sparkles burst around his head (BOING! BOING!). He is completely frozen and speechless: he does not say a word, his mouth stays open and still.
+
+8.0-10.0s — Zouitina is delighted: she giggles, steps close, and gently pats his cheek twice saying sweetly, with clear lip-sync:
+ZOUITINA: "Okay, okay~"
+At the same time the robot rolls in beside them and wipes the drool from Kim's chin with a little tissue, beeping, its eyes turning into happy half-moons. Kim melts with a blissful smile. Hold the last image with a sweet musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm sunset light, dynamic camera, very expressive faces. No subtitles, captions, speech bubbles, titles, logos, watermarks or on-screen text anywhere.
