@@ -327,3 +327,8 @@ Manus 프롬프트용 영어 묘사:
 
 ### ✅ 외전 4 «صوت السكّين» / 칼질 소리 (완성, 12.3초)
 프롬프트 `prompts/gaijeon4_kitchen.txt`, 참조 `reference/gaijeon4_kitchen.png`, 편집 `remotion/episodes/gaijeon4.json`(위쪽 밈 자막만).
+
+### ✅ 외전 6 «إلهة أحلامي» / 꿈속의 여신 (완성, 10초)
+프롬프트 `prompts/gaijeon6_goddess_v2.txt`(한 번에 이어지는 촬영 + 더블테이크), 참조 `reference/gaijeon6_namsan_storyboard.png`, 편집 `remotion/episodes/gaijeon6.json`. 첫 버전(컷 나눔)은 `gaijeon6_v1.mp4`.
+남은 흠: 대박 반응 클로즈업에서 킴이 주이티나 반대쪽을 봄.
+교훈(사용자): 반응 장면은 시선 방향까지 정한다. 예: "Kim looks to the RIGHT side of the frame, straight at Zouitina, who stands on the right".

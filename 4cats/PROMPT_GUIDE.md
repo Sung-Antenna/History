@@ -62,3 +62,6 @@ HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin
 ## 9. 표준 아랍어(푸스하) 회차 (20화부터 선택)
 - 다리자 대신 표준 아랍어로 할 때 HOW TO SPEAK 문단을 "Speak clear, natural MODERN STANDARD ARABIC (Fusha) — NOT Moroccan Darija, NOT Egyptian, Levantine or Gulf"로 바꾼다. 나머지 규칙(로마자만, ' = ain, 대문자 강세, 순서 뒤집지 말 것)은 동일. 예시 `prompts/ep20_robot_strike.txt`.
 - 로마자에 ḥ ḍ ʿ 같은 특수 부호 대신 ASCII(h, dh, ')를 쓴다.
+
+## 10. 시선 방향 (외전 6에서 배움)
+- 인물 위치(화면 왼쪽/오른쪽)와 반응할 때 바라보는 방향을 함께 적는다. 예: "ZOUITINA stands on the RIGHT of the frame. In the reaction close-up, Kim's face and eyes turn to the RIGHT, looking straight at her (not at the camera, not to the left)."
