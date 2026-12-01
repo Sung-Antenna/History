@@ -1,0 +1,23 @@
+{
+  "number": 20,
+  "titleAr": "حبيبة دخلات مسابقة الطبخ الكوري!",
+  "titleKo": "하비바, 한국 요리 대회에 나가다!",
+  "video": "episodes/ep20.mp4",
+  "videoSeconds": 15.083,
+  "opening": "card",
+  "ending": true,
+  "nextTeaserAr": "",
+  "nextTeaserKo": "",
+  "subtitles": { "bottom": 430, "showSpeaker": true, "showTranslation": true },
+  "cues": [
+    { "from": 0.1, "to": 3.4, "speaker": "chakilita",
+      "text": "دخلنا لنتفرّج على مسابقة الطبخ… فقرّرت أمّي أن تشارك!",
+      "translation": "요리 대회 구경하러 들어갔는데… 엄마가 참가하기로 했어요!" },
+    { "from": 4.7, "to": 7.2, "speaker": "habiba",
+      "text": "هل هذا طبخ أم مجرّد فلفل؟ أين التوابل؟!",
+      "translation": "이게 요리야, 그냥 고추야? 양념은 어디 있어?!" },
+    { "from": 10.9, "to": 14.9, "speaker": "chakilita",
+      "text": "دخلت لتنافس الكوريين… وخرجت تعلّم لجنة التحكيم الطبخ المغربي!",
+      "translation": "한국 셰프들이랑 겨루러 갔다가… 심사위원들한테 모로코 요리를 가르치고 나왔네요!" }
+  ]
+}

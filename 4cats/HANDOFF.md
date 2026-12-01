@@ -332,3 +332,6 @@ Manus 프롬프트용 영어 묘사:
 프롬프트 `prompts/gaijeon6_goddess_v2.txt`(한 번에 이어지는 촬영 + 더블테이크), 참조 `reference/gaijeon6_namsan_storyboard.png`, 편집 `remotion/episodes/gaijeon6.json`. 첫 버전(컷 나눔)은 `gaijeon6_v1.mp4`.
 남은 흠: 대박 반응 클로즈업에서 킴이 주이티나 반대쪽을 봄.
 교훈(사용자): 반응 장면은 시선 방향까지 정한다. 예: "Kim looks to the RIGHT side of the frame, straight at Zouitina, who stands on the right".
+
+### ✅ 20화 «حبيبة دخلات مسابقة الطبخ الكوري!» / 하비바, 한국 요리 대회에 나가다! (완성)
+프롬프트 `prompts/ep20_cooking_contest.txt`(로봇 파업 편 `ep20_robot_strike.txt`는 보류), 자막 `remotion/episodes/ep20.json`. 영상에서 킴이 심사위원 자리에 앉아 시식함(프롬프트와 다르지만 웃겨서 그대로). 샤킬리타 마지막 대사는 11초부터 심사 장면 위로 이어짐.
