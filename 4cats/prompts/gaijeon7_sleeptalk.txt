@@ -1,0 +1,34 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+START FRAME: the attached picture is the FIRST frame of the video. Start exactly from this image: the same bedroom at night, the same lighting, Zouitina on the LEFT side of the bed, Kim on the RIGHT side, the robot on its charging base at the foot of the bed on the right, the same camera. Then continue from it.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- KIM (RIGHT side of the bed): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, blue hanbok with a red ribbon. The gat stays on his head. His EYES STAY CLOSED the whole time: he is talking in his sleep.
+- ZOUITINA (LEFT side of the bed): adult female orange cat, big curly orange-red hair, emerald-green kaftan. Sleepy and loving; her eyes stay half closed.
+- THE ROBOT: small white robot with a black face screen and glowing blue eyes. It wakes up when Kim talks and only beeps.
+
+LOCATION: the cozy bedroom from the picture: blue walls and curtains, arched window with night outside, warm bedside lamps, purple patterned blanket. NO text, letters, numbers or logos anywhere.
+
+SOUND: quiet night ambience. No background music until the last second. The ONLY spoken words are Kim's sleep-talk and Zouitina's "Okay, okay~". Kim's "ha-ha-ha" part is his OWN silly made-up humming rhythm (not any real song's melody).
+
+SHOT LIST:
+
+0.0-1.0s — The start frame: both sleep peacefully. The robot's eyes are dim.
+
+1.0-3.5s — MEDIUM on Kim: still asleep with his eyes CLOSED, he suddenly frowns seriously and says in a slow, deep, dramatic sleepy voice, with clear lip-sync:
+KIM: "Life is difficult... but we have to survive."
+The robot's eyes light up, it turns its head toward Kim (beep?). Zouitina's mouth stays closed.
+
+3.5-6.0s — Kim, eyes still CLOSED, breaks into a goofy smile and sings a bouncy sleepy rhythm, his head, shoulders and paws grooving to the beat under the blanket, the gat bobbing:
+KIM: "Ha-ha-ha, ha-ha-ha, ha-ha-ha-haaa~... Hooligan~!"
+The robot bobs its head along to the rhythm, beeping on the beat.
+
+6.0-8.3s — CLOSE on the couple: Zouitina, half asleep with a tender smile, turns to Kim, gently pats his chest and strokes his cheek, and whispers softly, with clear lip-sync:
+ZOUITINA: "Okay, okay~"
+Kim's mouth stays closed now; he calms down and snuggles into the pillow.
+
+8.3-10.0s — Kim, eyes closed, falls straight into a loud cartoon snore: "Deu-reu-reung~ ZZZ" (cheeks puffing, gat trembling). Zouitina sighs with a smile and closes her eyes. The robot looks at the camera, shrugs its little arms, its eyes turning into sleepy half-moons. Hold with a soft comic musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, soft night lighting, gentle and funny. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
