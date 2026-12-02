@@ -1,0 +1,31 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT COUPLE PANTOMIME: nobody speaks any words. The story is told only with faces, eyes and gestures. Sounds only: gentle evening river ambience, steam, loud funny noodle slurps, a small "hmph", a tiny sad sigh, and light playful music.
+
+REFERENCE: the attached picture is a CHARACTER REFERENCE, not a scene. Copy ZOUITINA (left) and KIM (right) exactly. IGNORE the robot and the harbor background: they are NOT in this video.
+
+CHARACTERS (both ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. She is "on a diet".
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash. The gat stays on his head.
+
+POSITIONS AND GAZE (keep them the same the whole time): they sit side by side on a picnic mat on the grass. ZOUITINA sits on the LEFT of the frame, KIM sits on the RIGHT. When Zouitina looks at the ramyeon, her eyes turn to the RIGHT toward Kim's bowl. When Kim looks at her, he turns to the LEFT.
+
+LOCATION: ONE place — a Han River park in Seoul at golden sunset: green grass, the wide shining river below, a long bridge across the river, the Seoul city skyline and N Seoul Tower far in the distance, warm pink-orange sky. A small paper bowl of steaming Korean instant ramyeon with a pair of wooden chopsticks. NO text, letters, numbers, brands or logos anywhere (the bowl is plain).
+
+CAMERA: front-facing, steady, medium shot of the two on the mat with the river and the bridge behind them. Short close-ups only where written.
+
+SHOT LIST:
+
+0.0-2.0s — Kim happily lifts the lid of his steaming ramyeon bowl, eyes sparkling, and offers it to Zouitina with a smile. Zouitina crosses her arms, turns her nose up to the LEFT and shakes her head proudly: "no, I'm on a diet" ("hmph!").
+
+2.0-4.5s — Kim shrugs and slurps a big mouthful of noodles very loudly (SLUUURP!), cheeks full, blissful face. Zouitina, still facing away, slowly slides her eyes to the RIGHT toward the bowl... she swallows, her nose twitches at the steam.
+
+4.5-6.5s — Kim slurps again. Zouitina leans a little closer each time, eyes locked on the noodles, pretending not to care, her paw slowly creeping toward the chopsticks.
+
+6.5-8.5s — In one fast move, Zouitina grabs the bowl and the chopsticks and eats everything with huge happy slurps (SLURP-SLURP-SLURP!), cheeks puffed, eyes closed in joy. Kim freezes with his empty paws in the air, mouth open.
+
+8.5-10.0s — CLOSE on Kim: Zouitina hands the bowl back with a satisfied little smile; inside there is ONLY ONE single noodle left. Kim looks down at the one noodle, then at the camera with tiny comic tears in his eyes and a small sigh. Behind them the sunset glows on the river. Hold the last image with a short comic musical sting.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, clear exaggerated faces and gestures, fast comic timing. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
