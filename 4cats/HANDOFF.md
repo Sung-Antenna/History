@@ -335,3 +335,6 @@ Manus 프롬프트용 영어 묘사:
 
 ### ✅ 20화 «حبيبة دخلات مسابقة الطبخ الكوري!» / 하비바, 한국 요리 대회에 나가다! (완성)
 프롬프트 `prompts/ep20_cooking_contest.txt`(로봇 파업 편 `ep20_robot_strike.txt`는 보류), 자막 `remotion/episodes/ep20.json`. 영상에서 킴이 심사위원 자리에 앉아 시식함(프롬프트와 다르지만 웃겨서 그대로). 샤킬리타 마지막 대사는 11초부터 심사 장면 위로 이어짐.
+
+### ✅ 외전 8 «رامين نهر هان» / 한강 라면 (완성, 12.3초)
+프롬프트 `prompts/gaijeon8_hangang_ramyeon.txt`(상공 뷰 시작, 로봇 배달, 대사 2마디), 편집 `remotion/episodes/gaijeon8.json`.

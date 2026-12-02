@@ -1,0 +1,22 @@
+{
+  "number": 8,
+  "labelAr": "حلقة خاصة",
+  "labelKo": "외전",
+  "titleAr": "رامين نهر هان",
+  "titleKo": "한강 라면",
+  "video": "episodes/gaijeon8.mp4",
+  "videoSeconds": 12.25,
+  "opening": "card",
+  "ending": true,
+  "nextTeaserAr": "",
+  "nextTeaserKo": "",
+  "subtitles": { "bottom": 430, "showSpeaker": true, "showTranslation": true },
+  "cues": [
+    { "from": 3.95, "to": 4.9, "speaker": "zouitina",
+      "text": "حمية!",
+      "translation": "다이어트!" },
+    { "from": 9.25, "to": 10.3, "speaker": "zouitina",
+      "text": "المرّة القادمة!",
+      "translation": "다음에!" }
+  ]
+}
