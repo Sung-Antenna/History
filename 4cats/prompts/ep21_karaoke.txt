@@ -1,0 +1,50 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the four family characters' faces, hair, outfits, colors and sizes EXACTLY in every shot. From left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), KIM (black gat hat, blue hanbok). IGNORE the small robot and the background: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Confident diva; her shiny silver Moroccan teapot is next to her. She SINGS one short line.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks; she dances happily.
+- BLUE = KIM: adult male orange tabby cat, forehead stripes, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon, beige baggy trousers. NO baseball cap, NO necklace. He NEVER speaks; he claps shyly.
+All four are ADULTS of about the same height (Kim slightly taller). Nobody is a child or a kitten. No other characters.
+
+THE MOST IMPORTANT RULE — ONE VOICE PER SHOT: every line is spoken or sung in its own CLOSE-UP that shows ONLY that character. The wide shots have NO words at all (only music); everyone keeps their mouth closed there, except smiling.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks or sings words):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up, spoken
+2) 4.2-6.4s   — HABIBA (red), close-up, SUNG
+3) 11.6-14.5s — CHAKILITA (pink), close-up, spoken
+
+LOCATION: ONE place — a colorful Korean karaoke room (noraebang): a big glowing screen showing only colorful moving abstract lights and shapes, two wireless microphones, a tambourine, a long comfortable sofa, a low table, purple-pink-blue neon lights and a small disco ball. The screen, the remote and the walls show NO text, NO lyrics, NO letters, numbers or logos.
+
+MUSIC: an ORIGINAL upbeat karaoke instrumental (not any existing song), which at 6.5s turns into an original lively Moroccan chaabi-style rhythm with hand drums and clapping. Keep the music low under the spoken and sung lines.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation, no extra lyrics.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) in the karaoke room; behind her, blurred, Kim and Zouitina pick a song on the remote and Habiba sits proudly on the sofa next to her teapot.
+0.2-2.9s — CHAKILITA, amused, to the camera:
+"JEE-na n-JER-rbu l-ka-ra-O-ki l-ku-REE... w MA-ma rej-'AT-u SAH-ra dyal sha'-BEE!"
+[meaning: We came to try Korean karaoke... and Mom turned it into a chaabi party night!]
+
+SHOT 2 — 3.0-4.1s — WIDE, NO words: the music starts; Habiba stands up, grabs a microphone with confidence and fixes her glasses. Kim and Zouitina look at her, surprised.
+
+SHOT 3 — 4.1-6.5s — CLOSE-UP of HABIBA (red) alone, singing into the microphone with dramatic hand gestures and a playful shoulder shimmy, a short original Moroccan-style melody, with clear lip-sync:
+4.2-6.4s — HABIBA (sung): "a LAL-la LAL-la... HA-di HI-ya l-GHNI-ya!"
+[meaning: Oh lalla lalla... THIS is the song!]
+
+SHOT 4 — 6.5-11.5s — WIDE, NO words (instrumental chaabi rhythm only): the room turns into a party. Habiba dances with the microphone held high, shoulders shaking, hips swaying; Zouitina jumps up and dances with energetic chaabi moves next to her; Kim claps along on the beat with a shy smile, his gat bobbing; the neon lights and the disco ball flash in rhythm. At 10.8s Habiba ends with a dramatic superstar pose, microphone raised high, while Kim and Zouitina applaud.
+
+SHOT 5 — 11.5-14.6s — CLOSE-UP of CHAKILITA (pink) alone, sitting on the sofa, calm and sarcastic, to the camera:
+11.6-14.5s — CHAKILITA: "MA feh-MAT-sh l-GHNI-ya... w-LA-kin feh-MAT l-jum-HOOR!"
+[meaning: She didn't understand the song... but she understood the audience!]
+
+SHOT 6 — 14.6-15.0s — WIDE, NO words: Habiba bows proudly like a star while Kim and Zouitina laugh and applaud. Short funny musical sting and abrupt cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, smooth camera, expressive faces, natural dance moves (no distorted limbs), accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita use Moroccan Darija only. Zouitina and Kim never speak. Only the 3 lines above, no extra dialogue, no extra lyrics.
