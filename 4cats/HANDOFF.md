@@ -338,3 +338,6 @@ Manus 프롬프트용 영어 묘사:
 
 ### ✅ 외전 8 «رامين نهر هان» / 한강 라면 (완성, 12.3초)
 프롬프트 `prompts/gaijeon8_hangang_ramyeon.txt`(상공 뷰 시작, 로봇 배달, 대사 2마디), 편집 `remotion/episodes/gaijeon8.json`.
+
+### ✅ 21화 «حبيبة جربات الكاريوكي الكوري!» / 하비바, 한국 노래방에 가다! (완성)
+프롬프트 `prompts/ep21_karaoke.txt`, 자막 `remotion/episodes/ep21.json`. 샤킬리타 첫 대사는 클로즈업(0~2초) 뒤 넓은 화면 위로 4초까지 이어짐.
