@@ -353,4 +353,4 @@ Manus 프롬프트용 영어 묘사:
 - Manus 원본 12.25s 그대로 사용: 드론샷 → 끊김 없이 골목 벽화 앞으로 하강 → 각자 셀카 → 주이티나 뿌루퉁 → 로봇이 킴 소매 끌기 → 볼 부비 커플 셀카
 - 밈 캡션 «عندما ينسى زوجي أنّني معه في الصورة…» / "남편이 셀카에서 나를 까먹었을 때…" 하단(bottom 250), 0.1–10.2s만 표시 (마지막 클로즈업의 로봇 얼굴을 가리지 않게)
 - 설정 `remotion/episodes/gaijeon10.json`, 결과 `remotion/out/gaijeon10_final.mp4`
-- (수정) 0–7.7s 원본 효과음(띠띠띠)을 잔잔한 피아노+패드 배경음악으로 교체 → 7.7–8.1s 원본 소리로 페이드(로봇 등장 삐빅부터 원본). 음악은 `tools_calm_music.py`로 합성 (F장조 Fmaj7–Am7–Dm7–B♭maj7–C, 72bpm, 9초): `python3 tools_calm_music.py out.wav`
+- (수정) 0–7.6s 원본 효과음(띠띠띠)을 잔잔한 피아노+패드 배경음악으로 교체 → 음악은 6s부터 1.8s 페이드아웃, 7.6–8.0s 원본 소리로 페이드인(로봇 등장 삐빅부터 원본). 음악은 `tools_calm_music.py`로 합성 (F장조 Fmaj7–Am7–Dm7–B♭maj7–C, 72bpm, 9초): `python3 tools_calm_music.py out.wav`
