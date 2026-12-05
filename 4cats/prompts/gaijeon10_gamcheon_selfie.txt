@@ -1,0 +1,35 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT COUPLE COMEDY: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails and body language, with exaggerated cartoon slapstick timing. Sounds only: sea breeze, seagulls far away, phone camera shutter clicks, a small grumpy "hmph" huff (no words), cute robot beeps, light playful music.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: Gamcheon Culture Village in Busan, Korea — hundreds of small pastel houses (pink, blue, yellow, mint) stacked on a green hillside, narrow lanes, and the blue sea and harbor in the distance. Recreate this place in Pixar-style 3D.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE the harbor background of the bottom picture.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. Soft, cute expressions (even when pouting, she stays adorable, never angry or scary).
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps.
+- Each of Kim and Zouitina holds their OWN plain smartphone (no logos).
+
+POSITIONS AND GAZE (keep them the same from Shot 2 to the end): Kim and Zouitina stand side by side on a narrow lane, facing the camera, in front of a bright painted wall mural (flowers, fish and birds; NO letters). ZOUITINA stands on the LEFT of the frame, KIM on the RIGHT. When Kim looks at Zouitina, his eyes and head turn to the LEFT. When Zouitina looks at Kim, her eyes turn to the RIGHT. The colorful houses and the sea stay visible behind them the whole time.
+
+LOCATION: ONE place — Gamcheon Culture Village on a bright sunny day, clear blue sky. NO text, letters, numbers, signs, brands or logos anywhere (the mural has only pictures).
+
+SHOT LIST (ONE CONTINUOUS TAKE: the camera never cuts in Shots 1-2):
+
+SHOT 1 — 0.0-2.5s — HIGH DRONE VIEW, exactly like the top reference photo: the colorful hillside village, green mountains and the shining sea under a blue sky. The camera glides slowly forward and down over the rooftops.
+
+SHOT 2 — 2.5-5.0s — Without any cut, the camera keeps descending into a narrow lane and settles on a MEDIUM shot of Kim and Zouitina in front of the painted mural. Each one takes a SELFIE with their own phone: Zouitina makes a cute pose (paw under her chin, sweet smile). Kim is totally absorbed in HIMSELF: he holds his phone high, turned only toward his own face, making silly proud poses (V sign, puffed cheeks, raised eyebrows), his body slowly turning a little AWAY from her. Click! Click! Click!
+
+SHOT 3 — 5.0-6.5s — MEDIUM: Zouitina lowers her phone and looks to the RIGHT at Kim. Her ears go flat, she crosses her arms, puffs her cheeks into a cute pout and turns her nose up with a small "hmph" huff. Her tail flicks with annoyance.
+
+SHOT 4 — 6.5-8.0s — MEDIUM: Kim finally notices the silence. He lowers his phone and turns his head to the LEFT toward Zouitina, with a puzzled face: head tilted, one ear twitching, whiskers drooping, blinking slowly. He has no idea why she is upset.
+
+SHOT 5 — 8.0-10.0s — MEDIUM: the robot rolls in quickly from the RIGHT edge with a beep, grabs the hem of Kim's blue sleeve with its little hand and tugs and nudges him to the LEFT, toward Zouitina. Kim's eyes go wide, his ears pop up: "Aha!" (no words). He hops next to Zouitina, wraps an arm around her shoulders and holds his phone up high for a COUPLE selfie.
+
+SHOT 6 — 10.0-12.0s — CLOSE-UP of the couple, framed like a selfie: Zouitina, satisfied, closes her eyes happily and rubs her cheek against Kim's cheek (cheek-to-cheek nuzzle). Both smile big; Kim's eyes are happy curves. The robot pops up at the bottom corner of the frame with happy half-moon eyes, joining the photo. CLICK! A soft white camera flash. Hold the final happy image with the colorful houses and the sea behind them and a short cheerful musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, bright sunny colors, clear exaggerated faces and gestures, smooth cinematic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
