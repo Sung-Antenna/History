@@ -20,7 +20,7 @@
    "speaker": "chakilita",
    "text": "اليوم آخر عشاء مع عائلة كيم…",
    "translation": "오늘은 킴네 가족과 마지막 저녁…",
-   "darija": "اليوم آخر عشا مع عائلة كيم…"
+   "english": "Tonight is our last dinner with Kim's family…"
   },
   {
    "from": 2.6,
@@ -28,7 +28,7 @@
    "speaker": "chakilita",
    "text": "وغدًا نعود إلى المغرب!",
    "translation": "내일이면 모로코로 돌아가요!",
-   "darija": "وغدّا راجعين للمغرب!"
+   "english": "and tomorrow we go back to Morocco!"
   },
   {
    "from": 4.45,
@@ -36,7 +36,7 @@
    "speaker": "habiba",
    "text": "سأشتاق إليكم كثيرًا…",
    "translation": "정말 보고 싶을 거예요…",
-   "darija": "غادي توحشوني بزاف…"
+   "english": "I'm going to miss you so much…"
   },
   {
    "from": 6.25,
@@ -44,7 +44,7 @@
    "speaker": "habiba",
    "text": "خذي هذا الإبريق، تذكارًا منّي!",
    "translation": "이 주전자, 제 선물로 받아요!",
-   "darija": "خودي هاد البرّاد، تذكار منّي!"
+   "english": "Take this teapot as a keepsake from me!"
   },
   {
    "from": 10.95,
@@ -52,7 +52,7 @@
    "speaker": "chakilita",
    "text": "أمّي أهدت الإبريق…",
    "translation": "엄마가 주전자를 선물했는데…",
-   "darija": "ماما عطات البرّاد هدية…"
+   "english": "Mom gave away her teapot as a gift…"
   },
   {
    "from": 12.55,
@@ -60,7 +60,7 @@
    "speaker": "chakilita",
    "text": "واستعادته في ثلاث ثوانٍ!",
    "translation": "3초 만에 도로 가져갔어요!",
-   "darija": "وردّاتو فثلاث ثواني!"
+   "english": "and took it back in three seconds!"
   }
  ]
 }

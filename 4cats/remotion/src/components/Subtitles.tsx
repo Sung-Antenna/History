@@ -11,8 +11,8 @@ export type Cue = {
   text: string;
   /** translation shown smaller underneath (Korean for Darija lines, Darija for Kim's lines) */
   translation?: string;
-  /** optional third line: the line as actually spoken in Moroccan Darija (Arabic script), shown above the main text */
-  darija?: string;
+  /** optional English line, shown between the main (Arabic) text and the Korean translation */
+  english?: string;
 };
 
 export type SubtitleStyle = {
@@ -92,12 +92,12 @@ const CueCard: React.FC<{ cue: Cue; style: SubtitleStyle }> = ({ cue, style }) =
             <span style={{ fontFamily: FONT_KO_TEXT, fontWeight: 700, fontSize: 26, opacity: 0.9 }}>{sp.ko}</span>
           </div>
         )}
-        {cue.darija && (
-          <div style={{ marginBottom: 6 }}>
-            <Line text={cue.darija} size={size * 0.72} weight={700} color="#a8f0c6" opacity={0.95} />
+        <Line text={cue.text} size={size} weight={900} color="#ffffff" />
+        {cue.english && (
+          <div style={{ marginTop: 6 }}>
+            <Line text={cue.english} size={size * 0.64} weight={700} color="#bfe3ff" opacity={0.95} />
           </div>
         )}
-        <Line text={cue.text} size={size} weight={900} color="#ffffff" />
         {style.showTranslation && cue.translation && (
           <div style={{ marginTop: 8 }}>
             <Line text={cue.translation} size={size * 0.68} weight={700} color="#ffe6a6" opacity={0.95} />
