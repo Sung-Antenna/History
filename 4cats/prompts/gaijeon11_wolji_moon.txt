@@ -1,0 +1,34 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT ROMANTIC COMEDY: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails and body language, with exaggerated cartoon timing. Sounds only: soft night crickets, gentle water, a soft "plip" splash, cute robot beeps, a warm romantic melody (gugak flute and soft piano), a comic "bwong" sting when the moon breaks.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: Donggung Palace and Wolji Pond in Gyeongju, Korea, at night — traditional Korean pavilions with red pillars and green-painted eaves on a golden-lit stone wall, mirrored perfectly in a calm dark-blue pond. Recreate this place in Pixar-style 3D.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE the harbor background of the bottom picture.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. Soft, sweet expressions.
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps. Its round face screen can show pictures.
+
+POSITIONS AND GAZE: Kim and Zouitina stand side by side on the stone edge of the pond. ZOUITINA is on the LEFT of the frame, KIM on the RIGHT, the robot a little behind Kim on the RIGHT. When Kim looks at Zouitina, his eyes turn to the LEFT. When Zouitina looks at Kim, her eyes turn to the RIGHT.
+
+LOCATION: ONE place — Wolji Pond at night: a deep-blue night sky with a big bright FULL MOON, the glowing golden pavilions, and the full moon's round reflection floating on the calm pond right in front of the couple. NO text, letters, numbers, signs or logos anywhere.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — HIGH AERIAL VIEW slowly gliding down over Wolji Pond at night: the golden-lit pavilions mirrored in the still water, the full moon in the sky. The camera descends toward Kim and Zouitina at the edge of the pond.
+
+SHOT 2 — 2.0-4.0s — MEDIUM, from behind-side: Kim and Zouitina hold paws and look at the night view. Zouitina gazes at the glowing pavilions, enchanted, both paws on her cheek. Kim does not look at the view at all: he turns to the LEFT and gazes only at Zouitina, with soft loving eyes and a tiny heart-melted smile.
+
+SHOT 3 — 4.0-5.5s — Kim glances down and notices the big round MOON REFLECTION floating on the water in front of them. His eyes suddenly sparkle with a brilliant idea, his ears pop up. He raises one finger to Zouitina ("wait a moment!") and tiptoes to the very edge of the water.
+
+SHOT 4 — 5.5-8.0s — MEDIUM CLOSE: Kim kneels and very carefully lowers both paws into the water to scoop up the moon reflection, tongue out in concentration. Plip! Ripples spread and the moon reflection breaks into many wobbling golden pieces (comic "bwong" sting). Kim freezes: eyes popping out, mouth hanging open, whiskers drooping, water dripping from his paws. Behind him, the robot grabs its head with both little hands in shock.
+
+SHOT 5 — 8.0-10.0s — The robot rolls up next to sad Kim, beeps, and its round face screen turns into a glowing round yellow FULL MOON (with soft craters). Kim gasps, his eyes light up. He lifts the robot high with both arms, turns to the LEFT, kneels in front of Zouitina and presents the "moon" to her like a precious gift.
+
+SHOT 6 — 10.0-12.0s — CLOSE-UP of the couple: Zouitina bursts into a sweet laugh, covers her mouth, then leans down and gives Kim a kiss on the cheek. Kim blushes bright pink with a goofy happy grin. The robot's moon face changes into two glowing pink heart eyes, beeping happily. The golden pavilions and the real full moon shine behind them. Hold the last image with a warm musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, magical night light (deep blue sky, warm golden lamps, silver moonlight), clear exaggerated faces and gestures, smooth cinematic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
