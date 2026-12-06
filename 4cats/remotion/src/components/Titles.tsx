@@ -39,8 +39,9 @@ export const SeriesSubtitle: React.FC<{ size: number; style?: React.CSSPropertie
 );
 
 /** Episode badge: «الحلقة 3 · قوانين الدار» + Korean line underneath. */
-export const EpisodeBadge: React.FC<{ number: number; titleAr: string; titleKo: string; scale?: number; labelAr?: string; labelKo?: string }> = ({
+export const EpisodeBadge: React.FC<{ number: number; titleAr: string; titleKo: string; titleEn?: string; scale?: number; labelAr?: string; labelKo?: string }> = ({
   number,
+  titleEn,
   labelAr,
   labelKo,
   titleAr,
@@ -68,6 +69,9 @@ export const EpisodeBadge: React.FC<{ number: number; titleAr: string; titleKo: 
       <span style={{ opacity: 0.6 }}>·</span>
       <span>{titleAr}</span>
     </div>
+    {titleEn && (
+      <div style={{ fontFamily: FONT_KO_TITLE, fontSize: 38 * scale, color: "#bfe3ff", textShadow: "0 3px 10px rgba(0,0,0,0.8)" }}>{titleEn}</div>
+    )}
     <div style={{ fontFamily: FONT_KO_TITLE, fontSize: 40 * scale, color: COLORS.goldLight, textShadow: "0 3px 10px rgba(0,0,0,0.8)" }}>
       {labelKo ?? `${number}화`} · {titleKo}
     </div>
