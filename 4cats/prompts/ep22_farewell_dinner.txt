@@ -1,0 +1,54 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. LEFT part, from left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), KIM (black gat hat, blue hanbok). RIGHT part, from left to right: KIM'S MOTHER (blue hanbok), NUNA (pink-and-purple hanbok), SISTER-IN-LAW (mustard-and-brown hanbok), ELDEST BROTHER (glasses, navy vest). Copy all eight faces, hair, outfits and colors EXACTLY in every shot. IGNORE the small robot and the backgrounds: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Loving, dramatic, funny. Her shiny SILVER Moroccan teapot sits on the table in front of her.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks.
+- BLUE + GAT = KIM: adult male orange tabby cat, forehead stripes, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon. He NEVER speaks.
+- KIM'S MOTHER: elderly female orange tabby cat, silver-white fur on muzzle and cheeks, DARK-BROWN eyes, dark hair with silver strands in a low chignon bun with a silver binyeo hairpin, pale-blue floral silk scarf with pearl edge, periwinkle-blue jeogori, navy chima. Slightly shorter and rounder. Warm and kind. She NEVER speaks.
+- NUNA (Kim's older sister): orange tabby cat, glossy black half-up curly hair with a gold-and-purple flower hairpin, sheer fuchsia jeogori, deep-violet chima. Never speaks.
+- ELDEST BROTHER: male orange tabby cat, short dark hair gray at the temples, thin round metal glasses, wine-red jeogori, dark navy vest. Never speaks.
+- SISTER-IN-LAW: orange cat, straight chin-length brown bob, mustard-gold jeogori, chocolate-brown chima. Never speaks.
+Everybody is an ADULT; nobody is a child or a kitten. Habiba, Chakilita and Kim's mother keep warm, gentle, soft faces (no scowling).
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 4.6-6.9s   — HABIBA (red), close-up
+3) 11.2-14.0s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — a cozy Korean family dining room at night, warm lamp light, wooden walls and paper sliding doors. A long low wooden table full of Korean dishes: bulgogi, japchae, kimchi, many small side dishes, rice bowls, a pot of steaming stew, tea cups — and Habiba's shiny silver Moroccan teapot. NO text, letters, numbers, calendars, signs or logos anywhere.
+
+POSITIONS AND GAZE (the same in every wide shot): the family sits on floor cushions around the table. HABIBA sits at the LEFT end of the table and KIM'S MOTHER sits right next to her on her RIGHT, so the two mothers sit side by side in the center of the frame. Along the back of the table, facing the camera, from left to right: CHAKILITA, ZOUITINA, KIM, NUNA, ELDEST BROTHER, SISTER-IN-LAW. When Habiba looks at Kim's mother, her eyes turn to the RIGHT; when Kim's mother looks at Habiba, her eyes turn to the LEFT.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) at the dinner table; behind her, blurred, the two families smile and pass dishes.
+0.2-2.9s — CHAKILITA, warm and a little emotional, to the camera:
+"l-YUM A-kher 'SHA m'a 'A-i-lat KIM... w GHED-da raj-'IN l-MEGH-rib!"
+[meaning: Today is our last dinner with Kim's family... and tomorrow we go back to Morocco!]
+
+SHOT 2 — 3.0-4.5s — WIDE, NO dialogue: the whole table. Kim's mother smiles and puts a big piece of bulgogi into Habiba's rice bowl. Habiba looks around the table at everyone, touched, her eyes shining with happy tears.
+
+SHOT 3 — 4.5-7.0s — CLOSE-UP of HABIBA (red) alone, emotional, holding her silver teapot with both paws:
+4.6-6.9s — HABIBA: "GHA-di t-wah-SHU-ni b-ZZAF... KHU-di HAD l-ber-RAD, tez-KAR men-NI!"
+[meaning: I'm going to miss you so much... take this teapot, a keepsake from me!]
+
+SHOT 4 — 7.0-11.0s — WIDE, NO dialogue, the visual gag: Habiba solemnly places the silver teapot into the paws of Kim's mother (to her RIGHT). Kim's mother bows her head with a grateful smile and hugs the teapot to her heart. Everyone at the table smiles, touched. Habiba sits back with a brave smile... then her eyes slowly slide to the RIGHT toward the teapot. Her ears droop, her lower lip trembles. One second of silence. Then in one fast move she leans over, takes the teapot back and hugs it tightly against her chest with her eyes closed, deeply relieved. Kim's mother's paws stay frozen in the air, empty; she blinks. The whole family stares in amused surprise.
+
+SHOT 5 — 11.0-14.1s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+11.2-14.0s — CHAKILITA: "MA-ma 'TAT l-ber-RAD HA-di-ya... w red-DAT-u f-TLAT t-WA-ni!"
+[meaning: Mom gave the teapot as a gift... and took it back in three seconds!]
+
+SHOT 6 — 14.1-15.0s — WIDE, NO dialogue: Kim's mother laughs warmly and pats Habiba's shoulder; Habiba hugs her teapot proudly; the whole family laughs together around the table. Warm musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm lamp light, smooth camera, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina, Kim and Kim's Korean family never speak (only warm laughter, no words). Only the 3 lines above, no extra dialogue.
