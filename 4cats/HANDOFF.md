@@ -367,3 +367,9 @@ Manus 프롬프트용 영어 묘사:
 - 의도 전달을 위해 사용자가 요청: 제목·자막 "Oh my broken gift - Moon!". 제목 영어 줄(`titleEn`, 선택)을 오프닝 배지에 추가(아랍어 / 영어 / 한국어 순).
 - 자막 6.8–8.5s (킴이 얼어붙는 순간), 화자 표시 없음: «يا هديتي المكسورة… القمر!» / Oh my broken gift - Moon! / 아이고, 깨져 버린 내 선물… 달!
 - 설정 `remotion/episodes/gaijeon11.json`
+
+### ✅ 외전 12 — 전주 비빔밥 쟁탈전 / The Bibimbap Battle! (완성, 12.25초)
+- 프롬프트 `prompts/gaijeon12_jeonju_bibimbap.txt`, 레퍼런스 `reference/board_gaijeon12_jeonju.jpg` (전주 한옥마을 + 킴·주이티나·로봇). 로봇을 세 번째 주인공으로.
+- Manus 결과는 아쉬운 점 있음(로봇 작은 갓 없음, 2컷에서 킴·주이티나 좌우 바뀜, 줄다리기·불룩한 배가 약함, 간판에 글자) → 편집 없이 쓰고 밈 캡션으로 의도 보완.
+- 캡션 3개 국어, 전체 길이, 하단(bottom 150 — 식탁 장면에서 로봇·그릇을 가리지 않게): «روبوتي أجوع منّي!» / My robot is hungrier than me! / 우리 로봇이 나보다 더 배고파!
+- 제목: «معركة البيبيمباب!» / The Bibimbap Battle! / 전주 비빔밥 쟁탈전!. 설정 `remotion/episodes/gaijeon12.json`
