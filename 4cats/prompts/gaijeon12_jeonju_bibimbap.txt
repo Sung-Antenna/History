@@ -1,0 +1,32 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT FOOD COMEDY WITH THREE HEROES: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails, the robot's face screen and body language, with exaggerated cartoon slapstick timing. THE ROBOT IS THE STAR of this video, as active and expressive as Kim and Zouitina. Sounds only: autumn breeze, a stone-pot sizzle, spoons clanking, scraping and sliding bowl sounds, many cute excited robot beeps, a tiny robot "burp" beep, light playful gugak-style music.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: Jeonju Hanok Village in Korea in autumn — hundreds of traditional hanok houses with curved dark-gray tiled roofs, golden and red autumn trees. Recreate ONLY the hanok village in Pixar-style 3D; leave out the modern city buildings and the crane in the far background.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE the harbor background of the bottom picture.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. Soft, sweet expressions.
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest, and today a TINY black gat hat on its head. It only beeps. Its face screen shows big expressive eyes (happy half-moons, pleading sparkly eyes, determined eyes).
+
+POSITIONS AND GAZE (the same from Shot 3 to the end): the three sit behind a low wooden table outside a hanok restaurant, facing the camera. ZOUITINA sits on the LEFT, the ROBOT in the CENTER, KIM on the RIGHT. One big hot stone bowl of bibimbap sits on the table in front of the robot. When Kim looks at the robot, his eyes turn to the LEFT; when the robot looks at Kim, its eyes turn to the RIGHT.
+
+LOCATION: ONE place — Jeonju Hanok Village on a sunny autumn day: curved tiled roofs, wooden doors, stone walls, golden ginkgo and red maple leaves. NO text, letters, numbers, signs, menus or logos anywhere.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — HIGH AERIAL VIEW slowly gliding over the sea of curved hanok roofs and autumn trees under a blue sky, descending into a narrow hanok alley.
+
+SHOT 2 — 2.0-4.0s — MEDIUM in the alley: Kim points ahead excitedly at a hanok restaurant; Zouitina puts both paws on her cheeks, delighted. Between them, the ROBOT throws BOTH arms straight up high, its face screen showing huge happy half-moon eyes, beeping wildly and spinning once on its wheels.
+
+SHOT 3 — 4.0-6.0s — MEDIUM at the table: a sizzling hot stone bowl of bibimbap arrives — colorful vegetables, red gochujang and a shiny fried egg on top. Kim and Zouitina gasp with sparkling eyes. The ROBOT points at its own mouth with one little hand and rubs its round tummy with the other, its face screen showing big pleading sparkly eyes: "I'm hungry!" (no words).
+
+SHOT 4 — 6.0-9.0s — MEDIUM, the slapstick fight: the ROBOT grabs TWO spoons, one in each hand, and mixes the bibimbap furiously at super speed; rice and vegetables fly into the air, a bean sprout lands on Kim's gat. Kim's eyes pop: he grabs the bowl and pulls it to the RIGHT toward himself to protect it. The robot, with determined eyes on its screen, grabs the other side of the bowl and pulls it back to the LEFT. TUG-OF-WAR: the bowl slides right, left, right, left across the table. Zouitina, on the left, laughs so hard she covers her mouth with her paws.
+
+SHOT 5 — 9.0-12.0s — MEDIUM: the bowl is EMPTY. Kim stares into it, jaw dropped, a single grain of rice on his whisker. In the center, the ROBOT leans back with its round white body puffed out like a full tummy, patting it with both hands, its face screen showing blissful closed half-moon eyes; it gives a tiny "burp" beep. Zouitina giggles and feeds Kim one last spoonful from her own spoon; Kim chews happily, comforted. Hold the final image with a cheerful musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, bright sunny autumn colors, clear exaggerated faces and gestures, smooth cinematic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
