@@ -1,0 +1,51 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the four family characters' faces, hair, outfits, colors and sizes EXACTLY in every shot. From left to right: CHAKILITA (pink takchita), HABIBA (red kaftan), ZOUITINA (green kaftan), KIM (black gat hat, blue hanbok). IGNORE the small robot and the background: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Dramatic, stubborn, funny; she loves her shiny SILVER Moroccan teapot more than anything.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- GREEN = ZOUITINA (Kim's wife): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Background only, she NEVER speaks.
+- BLUE = KIM: adult male orange tabby cat, AMBER-GOLD eyes, black Korean gat hat with a peacock feather and a long colorful bead strap, bright BLUE hanbok jacket with a red ribbon. Background only, he NEVER speaks.
+- THE SECURITY OFFICER: an adult GRAY cat (gray fur, NOT orange, no glasses) in a plain navy-blue airport security uniform with a cap, rubber gloves. Polite and professional. He NEVER speaks; only puzzled faces and gestures.
+All family members are ADULTS. Nobody is a child or a kitten. Habiba and Chakilita keep warm, soft faces (no scowling).
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 5.6-7.7s   — HABIBA (red), close-up
+3) 11.2-13.9s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — a bright, modern airport security checkpoint: an inspection table with Habiba's open suitcase, a long X-ray machine with a black rubber conveyor belt and a tunnel with soft rubber flap curtains, gray plastic trays, big windows with an airplane outside. NO text, letters, numbers, signs, screens with writing or logos anywhere.
+
+POSITIONS AND GAZE: in the wide shots, the officer stands on the RIGHT behind the table; Habiba stands on the LEFT facing him. Zouitina and Kim wait further back in the queue, behind Habiba.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) in the airport queue; behind her, blurred, the officer opens Habiba's suitcase.
+0.2-2.9s — CHAKILITA, dry and amused, to the camera:
+"MA-ma WES-lat l-tef-TISH... w l-ber-RAD dyal-HA shed-DUH!"
+[meaning: Mom reached airport security... and they stopped her teapot!]
+
+SHOT 2 — 3.0-5.5s — WIDE, NO dialogue: the officer lifts the shiny silver teapot out of the neatly packed suitcase, turns it around with a puzzled face, sniffs the spout, then places it alone in a gray tray on the X-ray conveyor belt. Habiba gasps, both paws on her heart.
+
+SHOT 3 — 5.5-7.8s — CLOSE-UP of HABIBA (red) alone, pointing at the teapot, dramatic but warm:
+5.6-7.7s — HABIBA: "a w-LI-di! HA-da l-ber-RAD dya-LI... ma y-DUZ-sh b-WEH-du!"
+[meaning: My son! This is MY teapot... it does not go through alone!]
+
+SHOT 4 — 7.8-11.0s — WIDE, NO dialogue, the visual gag: Habiba climbs onto the moving conveyor belt, lies down on her back hugging the teapot tightly to her chest like a baby, and slowly slides into the X-ray tunnel with it, through the rubber flaps, with a proud, serene face. The officer's jaw drops, his cap tilts. In the background Zouitina covers her eyes and Kim's gat almost falls off. Two seconds later Habiba slides out of the other end of the tunnel, still lying on the belt, still hugging the teapot, smiling peacefully.
+
+SHOT 5 — 11.0-14.0s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+11.2-13.9s — CHAKILITA: "l-ber-RAD DKHEL l-s-ka-NIR... w MA-ma dekh-LAT m'-AH!"
+[meaning: The teapot went into the scanner... and Mom went in with it!]
+
+SHOT 6 — 14.0-15.0s — WIDE, NO dialogue: Habiba walks away proudly toward the gate, rocking the teapot in her arms like a baby. The officer, frozen, slowly raises one gloved hand as if to say something, then gives up. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, bright airport light, smooth camera, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina, Kim and the officer never speak. Only the 3 lines above, no extra dialogue.
