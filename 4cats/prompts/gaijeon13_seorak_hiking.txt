@@ -1,0 +1,32 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT HIKING COMEDY WITH THREE HEROES: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails, the robot's face screen and body language, with exaggerated cartoon slapstick timing. Sounds only: mountain wind, birds, crunching pebbles, Kim's loud huffing and puffing (no words), cute robot beeps, a big "whoosh" of wind, light adventurous music.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: Seoraksan mountain in Korea — dramatic pale granite peaks and cliffs covered with green pine forest under a blue sky with fluffy clouds. Recreate this place in Pixar-style 3D.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE the harbor background of the bottom picture.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery, plus hiking boots. Soft, sweet expressions (scared but cute, never angry).
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers, plus hiking boots and one trekking pole. The gat stays on his head until the wind takes it in Shot 5.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps. Its face screen shows big expressive eyes. It holds a tiny trekking pole.
+
+POSITIONS AND GAZE: on the trail Kim walks AHEAD (higher up, on the RIGHT side of the frame), Zouitina BEHIND him (lower, on the LEFT), the robot next to Zouitina. When Kim looks back at Zouitina, his eyes turn DOWN to the LEFT.
+
+LOCATION: ONE place — a rocky trail up Seoraksan on a sunny day: granite boulders, pine trees, the dramatic peaks all around, and a small rocky summit with a wide view over the mountains. NO text, letters, numbers, signs or logos anywhere.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — HIGH AERIAL VIEW slowly gliding past the dramatic granite peaks and pine forests of Seoraksan, exactly like the top reference photo, descending toward a small trailhead where the three heroes stand.
+
+SHOT 2 — 2.0-4.0s — MEDIUM at the trailhead: KIM, super confident, points his trekking pole up at the summit, stretches his arms and does a little jump in the air. ZOUITINA looks up at the steep rocky trail and her eyes go huge, ears flat. The ROBOT hides behind Zouitina's kaftan and peeks out with only its head, worried eyes on its screen.
+
+SHOT 3 — 4.0-6.5s — MEDIUM on a steep rock section: Kim hops up the boulders easily, like a mountain goat. Behind him, Zouitina freezes, hugging a big boulder with both paws, not moving at all, eyes shut tight, tail stiff. Kim looks back DOWN to the LEFT, panics, slides back down to her and gently holds out his paw. Zouitina opens one eye and carefully takes his paw.
+
+SHOT 4 — 6.5-9.0s — MEDIUM, THE REVERSAL: the three climb together, holding paws... and slowly everything flips. KIM is now completely exhausted: tongue hanging out, sweat flying, legs wobbling like jelly, crawling on all fours, his trekking pole dragging behind. ZOUITINA, now brave and cheerful, marches ahead and PULLS Kim up by his paw. The ROBOT pushes Kim's bottom up the slope with both little hands, its face screen showing determined eyes, beeping "heave-ho" beeps.
+
+SHOT 5 — 9.0-12.0s — WIDE at the SUMMIT with the grand mountain view: Zouitina spreads both arms wide, eyes closed, smiling happily in the cool wind. Kim, still panting, gives a proud thumbs-up. WHOOSH — a strong gust blows Kim's gat off his head! The robot jumps high into the air, catches the gat, and lands with the gat landing perfectly on its OWN head; it strikes a proud pose, happy half-moon eyes. Kim, bareheaded, has flattened "hat hair" with one funny tuft sticking straight up. Zouitina sees him and bursts out laughing, covering her mouth. Hold the final image with a cheerful musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, bright mountain sunlight, clear exaggerated faces and gestures, smooth cinematic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
