@@ -382,5 +382,5 @@ Manus 프롬프트용 영어 묘사:
 ### ✅ 외전 13 — 설악산 등산 대작전 / The Seoraksan Adventure (완성, 12.25초)
 - 프롬프트 `prompts/gaijeon13_seorak_hiking.txt`, 레퍼런스 `reference/board_gaijeon13_seorak.jpg` (설악산 + 킴·주이티나·로봇). Manus 원본 그대로 사용.
 - 흐름: 드론샷 → 허세 킴 점프 / 겁먹은 주이티나 / 숨은 로봇 → 바위에 붙은 주이티나에게 손 내밈 → 역전(녹초 킴, 끌어주는 주이티나, 엉덩이 미는 로봇) → 정상에서 갓이 날아가 로봇 머리에 착, 갓 눌린 머리 킴
-- 캡션 3개 국어, 전체 길이, bottom 150: «بطل تحت… منهَك فوق!» / A hero at the start… a wreck at the top! / 출발할 땐 영웅… 정상에선 녹초! (아랍어는 한 줄에 들어가도록 짧게)
+- (사용자 요청) 영상 속 자막 없음 — 3개 국어 제목은 오프닝 카드에만. **외전은 앞으로 되도록 영상 자막(밈 캡션)을 쓰지 않는다.**
 - 설정 `remotion/episodes/gaijeon13.json`
