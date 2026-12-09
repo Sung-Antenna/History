@@ -378,3 +378,9 @@ Manus 프롬프트용 영어 묘사:
 프롬프트 `prompts/ep23_airport_security.txt`(레퍼런스 `reference/cast_lineup.png`), 자막 `remotion/episodes/ep23.json`. Manus 원본 그대로 사용.
 개그 추가: 검색원(회색 고양이)이 주전자만 X-ray에 올림 → 하비바가 주전자를 안고 벨트에 누워 함께 통과. 대사: 샤킬리타 «ماما وصلات للتفتيش… والبرّاد ديالها شدّوه!» → 하비바 «آ وليدي! هادا البرّاد ديالي… ما يدوزش بوحدو!» → 샤킬리타 «البرّاد دخل للسكانير… وماما دخلات معاه!»
 자막 3개 국어(푸스하/영어/한국어), 제목도 3개 국어(`titleEn`).
+
+### ✅ 외전 13 — 설악산 등산 대작전 / The Seoraksan Adventure (완성, 12.25초)
+- 프롬프트 `prompts/gaijeon13_seorak_hiking.txt`, 레퍼런스 `reference/board_gaijeon13_seorak.jpg` (설악산 + 킴·주이티나·로봇). Manus 원본 그대로 사용.
+- 흐름: 드론샷 → 허세 킴 점프 / 겁먹은 주이티나 / 숨은 로봇 → 바위에 붙은 주이티나에게 손 내밈 → 역전(녹초 킴, 끌어주는 주이티나, 엉덩이 미는 로봇) → 정상에서 갓이 날아가 로봇 머리에 착, 갓 눌린 머리 킴
+- 캡션 3개 국어, 전체 길이, bottom 150: «بطل تحت… منهَك فوق!» / A hero at the start… a wreck at the top! / 출발할 땐 영웅… 정상에선 녹초! (아랍어는 한 줄에 들어가도록 짧게)
+- 설정 `remotion/episodes/gaijeon13.json`
