@@ -1,0 +1,32 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT BEACH SLAPSTICK COMEDY WITH THREE HEROES: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails, the robot's face screen and body language, with fast, exaggerated cartoon chase timing. Sounds only: waves, LOTS of squawking seagulls, flapping wings, crinkling snack bag, cartoon "boing" sounds for every jump, cute panicked robot beeps, playful fast music that turns warm at the end.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: Haeundae Beach in Busan, Korea, at sunset — a long curved golden-sand beach, a calm shining sea, tall city towers along the shore, the sun setting in a glowing orange-pink sky. Recreate this place in Pixar-style 3D.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE the harbor background of the bottom picture.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. Soft, sweet expressions.
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE big green-and-blue PEACOCK FEATHER and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head the whole time.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps. It can HOP and BOUNCE high off the sand like a spring.
+- SEAGULLS: many white-and-gray cartoon seagulls with yellow beaks, funny greedy faces.
+- The snack: a plain paper bag of shrimp-cracker snacks with NO writing and NO logo.
+
+LOCATION: ONE place — Haeundae Beach at golden sunset. NO text, letters, numbers, signs or logos anywhere (the towers have plain windows, no signs).
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — HIGH AERIAL VIEW at sunset, exactly like the top reference photo: the curved beach, the glowing sea and the tall towers, the sun low on the horizon. The camera glides down toward the sand where the three heroes stand.
+
+SHOT 2 — 2.0-4.0s — MEDIUM on the sand: KIM proudly holds up one shrimp cracker toward a single seagull, like a cool bird trainer. ZOUITINA (on the LEFT) watches, impressed, paws together. The ROBOT (between them) bounces up and down with excitement, happy half-moon eyes, beeping.
+
+SHOT 3 — 4.0-7.0s — WIDE, CHASE: SUDDENLY dozens of seagulls swoop down — but they ignore the cracker: they all want the PEACOCK FEATHER on Kim's gat! Kim grabs his gat with both paws and runs across the sand, JUMPING again and again — BOING, BOING — to dodge the diving seagulls. The ROBOT JUMPS right beside him, hopping high in the exact same rhythm, side by side, its face screen showing huge panicked eyes. Zouitina, on the LEFT, watches with both paws on her cheeks.
+
+SHOT 4 — 7.0-9.5s — WIDE: the ROBOT grabs the snack bag and shakes it high to lure the seagulls away from Kim — now the whole flock chases the ROBOT. The robot hops and bounces wildly across the sand — BOING, BOING — with seagulls landing in a funny row on top of its head. Kim hops along behind it, trying to help.
+
+SHOT 5 — 9.5-12.0s — MEDIUM in front of the sunset: Kim and the robot collapse on the sand side by side, panting, fur and feathers messed up. Kim touches his gat: the gat is still there, but the PEACOCK FEATHER IS GONE. His eyes go wide. He slowly looks up: one seagull walks proudly past in front of them, wearing Kim's peacock feather on its own head, chest puffed out, like a king. Kim's jaw drops; the robot's screen shows "shocked" round eyes. Zouitina bursts out laughing, covering her mouth. Hold the final image against the glowing orange sunset with a cheerful musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, clear exaggerated faces and gestures, smooth dynamic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
