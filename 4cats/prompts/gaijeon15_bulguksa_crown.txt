@@ -1,0 +1,34 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A SILENT ROYAL COMEDY WITH THREE HEROES: NOBODY SAYS ANY WORDS. The story is told only with eyes, ears, whiskers, paws, tails, the robot's face screen and body language, with exaggerated cartoon timing. Sounds only: temple wind chimes, autumn leaves, a magical sparkling shimmer, the gentle tinkling of the crown's gold pendants like tiny bells, cute robot beeps and clapping, a funny wobbling "boing-boing" sound, elegant gugak music.
+
+REFERENCE: the attached picture has THREE parts.
+- TOP photo = the LOCATION: Bulguksa Temple in Gyeongju, Korea, in autumn — the stone courtyard with the two famous stone pagodas (the ornate Dabotap and the simple Seokgatap), curved dark tiled roofs, red pillars, golden and red autumn trees, mountains behind. Recreate this place in Pixar-style 3D.
+- BOTTOM-LEFT picture = CHARACTER REFERENCE. Copy ZOUITINA (left), the small white ROBOT (center) and KIM (right) exactly. IGNORE its harbor background.
+- BOTTOM-RIGHT photo = the SILLA GOLD CROWN: a tall gold crown with three tree-shaped uprights and two antler-shaped side branches, covered with many small round gold spangles and curved green JADE comma-shaped beads (gogok), with gold pendants hanging from the band. Copy this crown faithfully and make it shine beautifully.
+
+CHARACTERS (Kim and Zouitina are ADULTS, a married couple; nobody is a child or a kitten):
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, emerald-green kaftan with gold embroidery. Soft, sweet, elegant expressions.
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with a peacock feather and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful star on its chest. It only beeps. Its face screen shows big expressive eyes.
+- The crown is a replica from a "Silla royal costume" experience; it rests on a small red silk cushion at the start.
+
+POSITIONS AND GAZE: in the courtyard, ZOUITINA stands on the LEFT, KIM on the RIGHT, the ROBOT between them a little in front. When Kim looks at Zouitina his eyes turn to the LEFT. The pagodas and tiled roofs stay visible behind them.
+
+LOCATION: ONE place — the Bulguksa courtyard on a sunny autumn day. NO text, letters, numbers, signs or logos anywhere.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — HIGH AERIAL VIEW over Bulguksa in autumn, like the top reference photo: the tiled roofs, the two stone pagodas, the golden trees and the mountains. The camera glides down into the courtyard where the three heroes stand.
+
+SHOT 2 — 2.0-4.0s — MEDIUM: KIM kneels on one knee and, with both paws, solemnly presents the shining Silla gold crown on its red silk cushion to Zouitina (to his LEFT). ZOUITINA gasps, both paws on her cheeks, eyes sparkling. The ROBOT claps its little hands, happy half-moon eyes, beeping.
+
+SHOT 3 — 4.0-6.5s — SLOW MOTION, the beauty shot: Kim gently places the crown on Zouitina's head. Close-up of the crown: sunlight sparkles across the gold, the many gold spangles flutter and the green jade beads swing and TINKLE like tiny bells. Zouitina lifts her chin and strikes an elegant Silla-queen pose, eyes half-closed with pride. Autumn leaves drift around her.
+
+SHOT 4 — 6.5-9.0s — MEDIUM, the gag: the crown is TOO HEAVY! Zouitina's head slowly tilts to the left... then to the right... she starts wobbling around like a spinning top, eyes swirling, the pendants jingling wildly ("boing-boing"). Kim and the robot rush in from both sides and hold her up: Kim steadies her shoulder, the robot props up her elbow, both with panicked faces.
+
+SHOT 5 — 9.0-12.0s — MEDIUM, the ending: Zouitina laughs, lifts the crown off her head and places it on the ROBOT. The robot is so small that the crown slides down and covers its whole body: only its wheels stick out at the bottom, and its two round glowing eyes peek out between the swinging jade beads, blinking happily. Kim and Zouitina lean their cheeks together and laugh. The robot does a proud little spin, jingling. Hold the final image in front of the pagodas with an elegant musical sting.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, bright autumn sunlight, the gold crown gleaming, clear exaggerated faces and gestures, smooth cinematic camera. No subtitles, captions, titles, speech bubbles, comic symbols, logos, watermarks or on-screen text anywhere.
