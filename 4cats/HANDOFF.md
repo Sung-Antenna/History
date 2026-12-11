@@ -389,3 +389,8 @@ Manus 프롬프트용 영어 묘사:
 - 프롬프트 `prompts/gaijeon14_haeundae_seagulls.txt`, 레퍼런스 `reference/board_gaijeon14_haeundae.jpg` (해운대 노을, 세로 사진 일부만 잘라 씀 + 킴·주이티나·로봇). Manus 원본 그대로 사용.
 - 흐름: 노을 드론샷 → 새우깡 내미는 킴 → 갈매기 떼가 공작 깃털을 노림, 킴과 로봇이 같이 팔짝팔짝 → 로봇이 과자로 유인 → 깃털 문 갈매기, 깃털 없는 갓의 킴, 빵 터진 주이티나
 - 영상 속 자막 없음(외전 원칙), 3개 국어 제목만. 설정 `remotion/episodes/gaijeon14.json`
+
+### ✅ 외전 15 — 불국사의 금관 / The Golden Crown of Bulguksa (완성, 12.25초)
+- 프롬프트 `prompts/gaijeon15_bulguksa_crown.txt`, 레퍼런스 `reference/board_gaijeon15_bulguksa.jpg` (불국사 사진(관광공사 로고 잘라냄) + 캐릭터 + 신라 금관 사진). 늘 입던 의상. Manus 원본 그대로 사용.
+- 흐름: 불국사 드론샷 → 킴이 금관을 바침 → 슬로모션으로 금관 쓰기 → 무거워 비틀비틀, 킴·로봇이 받침 → 금관을 로봇에게 씌움
+- 영상 속 자막 없음, 3개 국어 제목만. 설정 `remotion/episodes/gaijeon15.json`
