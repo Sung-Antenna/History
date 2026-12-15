@@ -1,0 +1,49 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy CHAKILITA (pink takchita, far left), HABIBA (red kaftan) and the small white ROBOT exactly: faces, hair, outfits, colors and sizes. IGNORE Zouitina, Kim and the background: they are NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet kaftan with gold embroidery. Dramatic, stubborn, loving; she adores her shiny SILVER Moroccan teapot and her traditional Moroccan home. Warm, funny faces (no real anger, no scowling).
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest. Cheerful and proud. It NEVER speaks; it only beeps and shows eyes on its face screen.
+Both cats are ADULTS. Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-2.9s   — CHAKILITA (pink), close-up
+2) 5.1-7.4s   — HABIBA (red), close-up
+3) 11.1-13.9s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — the family's living room in Casablanca, completely redesigned by the robot while the family was in Korea: an ultra-modern, all-white, futuristic room like a sci-fi hotel lobby — a minimalist white sofa, a glass table, glowing blue LED light strips, a shiny empty white floor, and a tall glass display pedestal with a spotlight. The traditional Moroccan sofas, carpets and cushions are all gone. Only the arched window still shows it is a Moroccan house. NO text, letters, numbers, screens with writing or logos anywhere.
+
+POSITIONS AND GAZE: in the wide shots HABIBA stands on the LEFT and the ROBOT on the RIGHT. When Habiba looks at the robot, her eyes turn to the RIGHT. Travel suitcases stand by the door behind Habiba.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — CLOSE-UP of CHAKILITA (pink) standing in the doorway next to the suitcases; behind her, blurred, the strange white futuristic living room.
+0.2-2.9s — CHAKILITA, amused, to the camera:
+"rje'-NA men ku-RYA... w l-QI-na r-RO-bo bed-DEL LI-na d-DAR KAM-la!"
+[meaning: We came back from Korea... and found the robot had changed the whole house!]
+
+SHOT 2 — 3.0-5.0s — WIDE, NO dialogue: Habiba walks in hugging her silver teapot and FREEZES. Her eyes grow huge behind her glasses; she slowly looks around the white room. The robot rolls up proudly from the RIGHT with happy half-moon eyes, gently takes the teapot out of her paws and places it on the tall glass pedestal under the spotlight, like a precious museum object. Beep beep!
+
+SHOT 3 — 5.0-7.5s — CLOSE-UP of HABIBA (red) alone, pointing at the teapot on the pedestal, shocked and dramatic but funny:
+5.1-7.4s — HABIBA: "HET-ta l-ber-RAD dya-LI WEL-la di-KOR?!"
+[meaning: Even my teapot has become decoration?!]
+
+SHOT 4 — 7.5-11.0s — WIDE, NO dialogue, fast funny montage in the same room: Habiba snatches the teapot back and hugs it. She pulls a rolled red Moroccan carpet out of her suitcase and kicks it so it unrolls across the white floor in one dramatic swoosh. She throws colorful embroidered cushions onto the white sofa, hangs a brass Moroccan lantern, and drapes a zellige-patterned throw over the glass table. The robot's eyes turn into confused spinning swirls; it rolls in a small circle, beeping helplessly.
+
+SHOT 5 — 11.0-14.0s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+11.1-13.9s — CHAKILITA: "r-RO-bo bed-DEL d-DAR f-si-MA-na... w MA-ma rej-'AT-ha f-d-QI-qa!"
+[meaning: The robot changed the house in a week... and Mom changed it back in a minute!]
+
+SHOT 6 — 14.0-15.0s — WIDE, NO dialogue: the room is cozy and Moroccan again. Habiba sits proudly on her carpet, hugging her teapot, chin up. Next to her the robot, now wearing a tiny red Moroccan fez, gives up and happily pours mint tea from high into a little glass, with happy half-moon eyes. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. The robot never speaks, only beeps. Only the 3 lines above, no extra dialogue.
