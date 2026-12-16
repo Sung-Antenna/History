@@ -1,0 +1,27 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A JOYFUL SOLO DANCE VIDEO: NOBODY SAYS ANY WORDS. ZOUITINA dances an energetic Moroccan CHAABI dance, like at a Moroccan wedding party. Music: a fast, happy Moroccan chaabi rhythm — darbuka and taarija hand drums, bendir frame drum, hand clapping and a lively violin (kamanja) melody. At the very end, a joyful Moroccan "you-you-you" zaghrouta ululation (no words). Also: ocean waves and soft seagulls under the music, cute robot beeps.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: the Hassan II Mosque in Casablanca, Morocco — the very tall square minaret and the green-roofed prayer hall standing right at the edge of the Atlantic Ocean. Recreate it in Pixar-style 3D, far away across the water, as a majestic background only.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left, green kaftan) and the small white ROBOT exactly. IGNORE the man on the right edge and the background of the bottom picture.
+
+CHARACTERS:
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, gold earrings, emerald-green kaftan with gold embroidery. Today she also ties a shiny GOLD-FRINGED sash (hzam) around her hips. Happy, confident, joyful, graceful; she is an ADULT, not a child or a kitten.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest. It only beeps.
+
+LOCATION: ONE place — the seaside promenade (corniche) of Casablanca at golden sunset: a wide pale stone walkway, low green plants with little pink flowers, big white Atlantic waves breaking on dark rocks, and far across the water the Hassan II Mosque with its tall minaret glowing in the warm sunset light. Zouitina dances on the promenade, NOT at the mosque. No other people. NO text, letters, numbers, signs or logos anywhere.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-2.0s — AERIAL VIEW at golden sunset gliding over the Atlantic waves toward the coast, the Hassan II Mosque and its tall minaret glowing majestically at the water's edge; the camera curves down to the seaside promenade where Zouitina stands.
+
+SHOT 2 — 2.0-3.5s — MEDIUM, the Hassan II Mosque far in the background across the water: Zouitina ties the gold-fringed sash around her hips with a quick confident snap, flips her curly hair and winks at the camera. The music kicks in with a drum roll.
+
+SHOT 3 — 3.5-8.0s — FULL BODY, the CHAABI DANCE, on the beat, smooth and fun (keep it graceful and family-friendly): she shimmies her shoulders fast; claps her paws high above her head in the chaabi rhythm; does side steps with a joyful hip sway that makes the gold fringe on her sash bounce; then lifts the hem of her kaftan slightly and spins once so the green kaftan flares out like a flower. Her curly hair bounces, her face shines with happiness. The camera circles around her gently.
+
+SHOT 4 — 8.0-10.0s — FINALE: Zouitina spins twice quickly and stops in a proud Moroccan pose — one paw resting on her forehead, the other on her hip, chin up, big smile. At the same moment, the ROBOT pops into the frame from the RIGHT, playing a small taarija hand drum with happy half-moon eyes, bouncing to the beat. A joyful "you-you-you" zaghrouta ululation fills the air. Hold the final pose with the glowing minaret and the sunset behind them.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, rhythmic dance perfectly on the beat, smooth cinematic camera. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
