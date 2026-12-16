@@ -399,3 +399,9 @@ Manus 프롬프트용 영어 묘사:
 프롬프트 `prompts/ep24_home_makeover.txt`(레퍼런스 `reference/cast_lineup.png`), 자막 `remotion/episodes/ep24.json`. Manus 원본(WhatsApp 화질 576×1008) 그대로 사용.
 수정한 흐름: 로봇이 하비바 주전자를 유리 진열대에 올림 → «حتى البرّاد ديالي ولّا ديكور؟!» → 1분 만에 모로코식 복구 → 페즈 쓴 로봇이 차를 따름. 마지막 대사 «الروبو بدّل الدار فسيمانة… وماما رجّعاتها فدقيقة!»
 자막·제목 3개 국어(푸스하/영어/한국어).
+
+### ✅ 외전 16 — 카사블랑카 샤아비 댄스 / Chaabi Dance in Casablanca (완성, 10.1초)
+- 프롬프트 `prompts/gaijeon16_casablanca_chaabi.txt`, 레퍼런스 `reference/board_gaijeon16_casablanca.jpg` (하산 2세 모스크(사진 속 실제 인물은 잘라냄) + 킴·주이티나·로봇). 춤은 모스크가 아닌 해변 산책로에서.
+- 문제: 피날레(7.75s~)에 킴이 두 명 나옴(왼쪽 깃털 갓, 오른쪽 깃털 없는 갓). 수정: 7.75s부터 화면을 crop=500:889:276:300 → 768×1344로 확대해 왼쪽 킴을 잘라냄 (주이티나·오른쪽 킴·로봇만 남음). 소리는 원본 그대로.
+- 교훈: 백댄서로 캐릭터를 나중에 등장시키면 Manus가 복제할 수 있음 → "exactly ONE Kim" 명시 필요.
+- 영상 속 자막 없음, 3개 국어 제목만. 설정 `remotion/episodes/gaijeon16.json`
