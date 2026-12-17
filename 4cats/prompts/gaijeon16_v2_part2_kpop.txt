@@ -1,0 +1,27 @@
+NEW TASK: create a brand-new 5-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files.
+
+A K-POP DANCE SOLO. NOBODY SAYS ANY WORDS. ONLY ONE CHARACTER: ZOUITINA. No other characters at all (no Kim, no robot, no people).
+
+REFERENCE: the attached picture has TWO parts. TOP photo = the LOCATION (Hassan II Mosque in Casablanca, far across the sea, background only). BOTTOM picture = copy ZOUITINA (left, green kaftan) exactly. IGNORE Kim, the robot and the background of the bottom picture.
+
+ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, gold earrings, emerald-green kaftan with gold embroidery, a gold sash around her hips, white sneakers. Confident, sharp, happy dancer. ADULT, not a kitten.
+
+LOCATION: the seaside promenade of Casablanca at golden sunset: pale stone paving, low plants with pink flowers, Atlantic waves on dark rocks, and far away across the water the tall minaret of the Hassan II Mosque. NO text, letters, signs or logos.
+
+MUSIC: a fast, punchy K-pop dance beat (strong kick drum, snaps, synth bass) with a Moroccan darbuka drum on top. Every move hits exactly on the beat.
+
+CAMERA: ONE continuous shot, fixed in FRONT of her like an audience watching a stage, FULL BODY — her feet are ALWAYS visible. No cuts.
+
+0.0-5.0s — Zouitina does EIGHT DIFFERENT fast K-pop moves in a row, each about 0.6 seconds (two fast beats), and her LEGS AND FEET MOVE DYNAMICALLY in every move — she is never standing still:
+  1) BODY WAVE from chest to knees with a quick step-touch right-left.
+  2) ARM PUNCH diagonally up with a KICK-BALL-CHANGE step.
+  3) SHOULDER POPS while SLIDING sideways with heel-toe feet.
+  4) RUNNING MAN step, arms pumping.
+  5) HAIR FLIP with a quick 90-degree PIVOT step, curls flying.
+  6) POINTS at the camera and does two strut steps forward.
+  7) FINGER HEART next to her cheek with quick CROSS-STEP bounces.
+  8) JUMPS into a WIDE STANCE, both arms sweeping out on the landing.
+
+Vertical 9:16, exactly 5 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, crisp K-pop timing. No subtitles, captions, titles, logos, watermarks or on-screen text.

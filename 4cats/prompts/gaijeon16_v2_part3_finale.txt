@@ -1,0 +1,29 @@
+NEW TASK: create a brand-new 5-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files.
+
+THE FINALE OF A DANCE. NOBODY SAYS ANY WORDS.
+
+EXACTLY THREE CHARACTERS: ZOUITINA, ONE KIM and ONE ROBOT. There is only ONE Kim and only ONE robot. Never duplicate any character.
+
+REFERENCE: the attached picture has TWO parts. TOP photo = the LOCATION (Hassan II Mosque in Casablanca, far across the sea, background only). BOTTOM picture = copy ZOUITINA (left, green kaftan), the ROBOT (center) and KIM (right) exactly. IGNORE the background of the bottom picture.
+
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes, gold earrings, emerald-green kaftan with gold embroidery, gold sash around her hips, white sneakers.
+- KIM (only ONE): adult male orange tabby cat, AMBER-GOLD eyes, black Korean gat hat with ONE peacock feather and a bead strap, royal-blue hanbok jacket with a red sash, cream trousers.
+- ROBOT (only ONE): small cute white robot on wheels, black face screen with glowing BLUE eyes, colorful zellige star on its chest, two little arms.
+
+LOCATION: the seaside promenade of Casablanca at golden sunset, pale stone paving, pink flowers, Atlantic waves, and the tall minaret of the Hassan II Mosque far across the water. NO text, letters, signs or logos.
+
+MUSIC: the last bars of a Moroccan-K-pop fusion beat slowing down, ending on one big final hit, then a joyful "you-you-you" zaghrouta ululation (no words).
+
+CAMERA: ONE continuous shot, fixed in FRONT, like an audience watching a stage, FULL BODY with feet visible. No cuts.
+
+0.0-2.5s — SLOW MOTION, elegant: Zouitina, alone in the CENTER, steps her RIGHT FOOT BACK behind her left leg and does one slow, graceful HOOK TURN on the spot, kaftan and curls flowing. Exactly during her turn, KIM SLIDES IN smoothly from the LEFT edge of the frame and the ROBOT SLIDES IN from the RIGHT edge (gliding on the stone), and they stop one on each side of her, slightly behind her.
+
+2.5-5.0s — On the final hit all three strike the FINAL POSE and HOLD it, facing the camera:
+  - ZOUITINA in the center: one paw on her hip, the other paw on her forehead, chin up, big smile.
+  - KIM on the LEFT of the frame: his outer (left) arm stretched straight out DIAGONALLY UP to the upper-left; other paw on his hip.
+  - ROBOT on the RIGHT of the frame: its outer (right) arm stretched straight out DIAGONALLY UP to the upper-right; other arm on its hip.
+  - Seen from the front, Kim's arm and the robot's arm form one big "V" shape opening upward, with Zouitina standing in the middle of the V. The zaghrouta rings out; they hold the pose.
+
+Vertical 9:16, exactly 5 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light. No subtitles, captions, titles, logos, watermarks or on-screen text.
