@@ -1,0 +1,44 @@
+NEW TASK: create a brand-new 13-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+A JOYFUL DANCE VIDEO: NOBODY SAYS ANY WORDS. ZOUITINA dances a Moroccan CHAABI dance that turns into a fast, sharp K-POP dance, and ends with KIM and the ROBOT sliding in beside her for the final pose.
+
+MUSIC: it starts as a happy Moroccan chaabi rhythm (darbuka and taarija hand drums, clapping, a lively violin). Right after her spin, a big BEAT DROP switches it into a fast, punchy K-pop dance beat (strong kick drum, snaps, synth bass) with the darbuka still playing on top — a Moroccan-K-pop fusion. Every dance move hits exactly on the beat. At the end, a joyful Moroccan "you-you-you" zaghrouta ululation (no words). Ocean waves softly underneath.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: the Hassan II Mosque in Casablanca, Morocco — the very tall square minaret and the green-roofed prayer hall standing right at the edge of the Atlantic Ocean. Recreate it in Pixar-style 3D, far away across the water, as a majestic background only.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left, green kaftan), the small white ROBOT (center) and KIM (right, gat hat and blue hanbok) exactly. IGNORE the background of the bottom picture.
+
+CHARACTERS — EXACTLY THREE CHARACTERS IN THE WHOLE VIDEO. There is only ONE Kim and only ONE robot. Never duplicate any character.
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, gold earrings, emerald-green kaftan with gold embroidery, a shiny GOLD-FRINGED sash (hzam) tied around her hips, and white sneakers under the kaftan. Happy, confident, sharp and graceful dancer. She is an ADULT, not a child or a kitten.
+- KIM (only ONE Kim): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE green-and-blue PEACOCK FEATHER and a colorful bead strap, royal-blue hanbok jacket with a red sash, cream trousers. The gat stays on his head. He appears ONLY in the finale.
+- THE ROBOT (only ONE robot): small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest, two little arms. It appears ONLY in the finale.
+
+LOCATION: ONE place — the seaside promenade (corniche) of Casablanca at golden sunset: a wide pale stone walkway, low green plants with little pink flowers, white Atlantic waves breaking on dark rocks, and far across the water the Hassan II Mosque with its tall minaret glowing in the sunset light. They dance on the promenade, NOT at the mosque. No other people. NO text, letters, numbers, signs or logos anywhere.
+
+CAMERA: from Shot 3 on, the camera faces Zouitina from the FRONT, like an audience watching a stage, FULL BODY so her feet are always visible.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-1.5s — AERIAL VIEW at golden sunset gliding over the Atlantic waves toward the glowing Hassan II Mosque, then curving down to the seaside promenade where Zouitina stands.
+
+SHOT 2 — 1.5-2.5s — MEDIUM: Zouitina ties the gold-fringed sash around her hips with a quick snap, flips her curly hair and winks at the camera.
+
+SHOT 3 — 2.5-5.0s — FULL BODY, CHAABI: she shimmies her shoulders, claps high above her head in the chaabi rhythm, sways her hips so the gold fringe bounces (graceful and family-friendly), then lifts her kaftan hem slightly and SPINS ONCE so the green kaftan flares out like a flower.
+
+SHOT 4 — 5.0-10.0s — FULL BODY, K-POP: the beat drops. Right after the spin, Zouitina switches to a fast, sharp, powerful K-pop routine: EIGHT DIFFERENT MOVES, each lasting exactly TWO fast beats (about 0.6 seconds each), with strong, dynamic footwork in every move — her legs and feet are always moving, never standing still:
+  1) BODY WAVE down from chest to knees while doing a quick step-touch right-left.
+  2) ARM PUNCH: right arm punches diagonally up, left arm down, with a KICK-BALL-CHANGE step.
+  3) SHOULDER POPS twice while SLIDING sideways to the right with a heel-toe slide.
+  4) RUNNING MAN step in place, arms pumping in rhythm.
+  5) HAIR FLIP with a quick 90-degree PIVOT STEP, curls flying.
+  6) POINT AND STRUT: points at the camera, then two confident strut steps forward.
+  7) FINGER HEART with both paws next to her cheek while doing quick CROSS-STEP bounces (feet crossing front and back).
+  8) JUMP into a WIDE STANCE landing, both arms sweeping out to the sides on the landing beat.
+
+SHOT 5 — 10.0-13.0s — FULL BODY from the front, THE FINALE (slightly slow motion, elegant):
+  - 10.0-11.5s: Zouitina steps her RIGHT FOOT BACK, hooks it behind her left leg and does a slow, elegant HOOK TURN (one full graceful turn on the spot), her green kaftan and curly hair flowing in slow motion. EXACTLY in time with her hook turn, KIM SLIDES IN from the LEFT side of the frame and the ROBOT SLIDES IN from the RIGHT side (smooth sliding on the stone floor), and they stop right beside her, one on each side, a little behind her.
+  - 11.5-13.0s: all three hit the FINAL POSE together on the last beat and HOLD it. Zouitina in the CENTER faces the camera: one paw on her hip, the other paw resting on her forehead (Moroccan pose), chin up, big smile. KIM (on the LEFT side of the frame) stretches his outer arm straight out DIAGONALLY UP and to the LEFT; the ROBOT (on the RIGHT side of the frame) stretches its outer arm straight out DIAGONALLY UP and to the RIGHT. Seen from the front (the audience's view), Kim's arm and the robot's arm together form a big "V" shape opening upward, with Zouitina standing in the middle of the V. Their other paws rest on their hips. Kim's peacock feather and the robot's happy half-moon eyes shine in the sunset; a joyful "you-you-you" zaghrouta rings out. Hold the final V pose with the glowing minaret behind them.
+
+Vertical 9:16, exactly 13 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, crisp K-pop choreography timing, smooth cinematic camera. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
