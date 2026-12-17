@@ -1,0 +1,51 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, fur and sizes of CHAKILITA (far left), HABIBA (second from left) and ZOUITINA (third from left) EXACTLY. IGNORE Kim, the small robot and the background: they are NOT in this video. In this episode HABIBA and ZOUITINA wear SPORTSWEAR instead of their kaftans (see below); CHAKILITA keeps her pink takchita.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- PURPLE = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry (keep it!), a modest, slightly too-tight PURPLE tracksuit and white sneakers. Dramatic, stubborn, funny, and NOT a fan of sport. Her shiny SILVER Moroccan teapot is always near her. Warm, funny faces.
+- GREEN = ZOUITINA (her youngest daughter): adult female orange cat, big curly AUBURN hair in a high ponytail, BROWN eyes, gold earrings, a modest emerald-GREEN sports outfit (long sleeves, long leggings) and sneakers. Energetic, cheerful, athletic. She NEVER speaks.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+All three are ADULTS. Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-3.4s   — CHAKILITA (pink), close-up
+2) 7.6-9.9s   — HABIBA (purple), close-up
+3) 11.4-14.1s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — the family's cozy Moroccan living room: traditional Moroccan sofas with embroidered cushions, colorful Moroccan carpets, brass lanterns, zellige tiles, an arched window. In the middle of the carpet: a blue exercise mat and a pair of small pink dumbbells. On a low round table next to the mat: the silver teapot and two small mint-tea glasses. NO text, letters, numbers, screens with writing or logos anywhere.
+
+POSITIONS AND GAZE: in the wide shots ZOUITINA stands on the LEFT side of the mat and HABIBA on the RIGHT side, next to the tea table. When Zouitina looks at Habiba, her eyes turn to the RIGHT.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no French, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.5s — CLOSE-UP of CHAKILITA (pink) on the sofa, a tea glass in her paw; behind her, blurred, Zouitina warms up on the mat.
+0.2-3.4s — CHAKILITA, amused, to the camera:
+"zwi-TI-na qer-RAT t-DIR l-MA-ma r-ri-YA-da... wa-LA-kin MA-ma 'and-HA bar-NA-mej A-khor!"
+[meaning: Zouitina decided to make Mom do sport... but Mom has another plan!]
+
+SHOT 2 — 3.5-5.5s — WIDE, NO dialogue: Zouitina, in green sportswear, does fast energetic jumping jacks on the mat with a big smile. Habiba marches in proudly in her purple tracksuit like a champion athlete, the silver teapot in one paw. She sets the teapot carefully on the tea table and does one dramatic, slow stretch. Zouitina looks at the teapot, surprised.
+
+SHOT 3 — 5.5-7.5s — WIDE, NO dialogue, the gag: Zouitina jumps high, again and again, cheering Habiba on. Habiba takes a huge deep breath, bends her knees... and does ONE tiny jump: her feet barely leave the floor. She lands with a loud BOOM — the whole room shakes, and the tea glasses on the table jump higher than she did! Habiba immediately flops down to sit on the mat, exhausted, fanning herself with her paw. Zouitina freezes mid-jump, staring in disbelief.
+
+SHOT 4 — 7.5-10.0s — CLOSE-UP of HABIBA (purple) alone, sitting on the mat, wiping her forehead dramatically, reaching toward the teapot:
+7.6-9.9s — HABIBA: "SA-fi! HAD r-ri-YA-da kat-JIB l-'A-tesh... FIN HU-wa l-a-TAY?"
+[meaning: That's it! This sport makes me thirsty... where is the tea?]
+
+SHOT 5 — 10.0-11.3s — WIDE, NO dialogue: Habiba, sitting happily on the mat, lifts the silver teapot high and pours a long Moroccan stream of mint tea into her glass — then lifts the teapot up and down again and again like a dumbbell, proudly showing her "muscle". Zouitina stands beside her with her paws on her hips, deeply disappointed, the pink dumbbells forgotten at her feet.
+
+SHOT 6 — 11.3-14.2s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+11.4-14.1s — CHAKILITA: "r-ri-YA-da l-wa-HI-da LLI DAR-et MA-ma... HI-ya REF' l-ber-RAD!"
+[meaning: The only exercise Mom did... was lifting the teapot!]
+
+SHOT 7 — 14.2-15.0s — WIDE, NO dialogue: Habiba raises the teapot high above her head like a gold trophy, beaming with pride, sipping her tea. Zouitina falls face-down onto the exercise mat, completely defeated. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm home light, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina never speaks (only cheerful exercise breathing, no words). Only the 3 lines above, no extra dialogue.
