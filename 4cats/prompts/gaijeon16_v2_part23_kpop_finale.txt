@@ -1,0 +1,39 @@
+NEW TASK: create a brand-new 10-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the timeline EXACTLY, second by second. The video MUST be a full 10 seconds long.
+
+A K-POP DANCE SOLO WITH A FINALE. NOBODY SAYS ANY WORDS.
+
+EXACTLY THREE CHARACTERS IN THE WHOLE VIDEO: ZOUITINA, ONE KIM and ONE ROBOT. There is only ONE Kim and only ONE robot. Never duplicate any character. For the first 5 seconds ONLY ZOUITINA is in the frame — Kim and the robot are NOT visible until they slide in at 5.0s.
+
+REFERENCE: the attached picture has TWO parts. TOP photo = the LOCATION (Hassan II Mosque in Casablanca, far across the sea, background only). BOTTOM picture = copy ZOUITINA (left, green kaftan), the ROBOT (center) and KIM (right) exactly. IGNORE the background of the bottom picture.
+
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, gold earrings, emerald-green kaftan with gold embroidery, a gold sash around her hips, white sneakers. Confident, sharp, happy dancer. ADULT, not a kitten.
+- KIM (only ONE): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a bead strap, royal-blue hanbok jacket with a red sash, cream trousers.
+- ROBOT (only ONE): small cute white robot on wheels, black face screen with glowing BLUE eyes, colorful zellige star on its chest, two little arms.
+
+LOCATION: ONE place — the seaside promenade of Casablanca at golden sunset: pale stone paving, low plants with pink flowers, Atlantic waves on dark rocks, and far away across the water the tall minaret of the Hassan II Mosque. No other people. NO text, letters, signs or logos.
+
+MUSIC: a fast, punchy K-pop dance beat (strong kick drum, snaps, synth bass) with a Moroccan darbuka drum on top. Every move hits exactly on the beat. At 5.0s the beat slows down dramatically for the finale, ends on one big final hit at 7.5s, then a joyful "you-you-you" zaghrouta ululation (no words).
+
+CAMERA: ONE continuous shot, fixed in FRONT, like an audience watching a stage, FULL BODY — feet ALWAYS visible. Wide enough that there is empty space on both sides of Zouitina for Kim and the robot to slide into later. No cuts.
+
+0.0-5.0s — K-POP SOLO: Zouitina, alone in the center, does EIGHT DIFFERENT fast K-pop moves in a row, each about 0.6 seconds (two fast beats). Her LEGS AND FEET MOVE DYNAMICALLY in every move — she is never standing still:
+  1) BODY WAVE from chest to knees with a quick step-touch right-left.
+  2) ARM PUNCH diagonally up with a KICK-BALL-CHANGE step.
+  3) SHOULDER POPS while SLIDING sideways with heel-toe feet.
+  4) RUNNING MAN step, arms pumping.
+  5) HAIR FLIP with a quick 90-degree PIVOT step, curls flying.
+  6) POINTS at the camera and does two strut steps forward.
+  7) FINGER HEART next to her cheek with quick CROSS-STEP bounces.
+  8) JUMPS into a WIDE STANCE, both arms sweeping out on the landing.
+
+5.0-7.5s — HOOK TURN (slow motion, elegant): Zouitina steps her RIGHT FOOT BACK behind her left leg and does one slow, graceful HOOK TURN on the spot, kaftan and curls flowing. Exactly during her turn, KIM SLIDES IN smoothly from the LEFT edge of the frame and the ROBOT SLIDES IN from the RIGHT edge (gliding on the stone), and they stop one on each side of her, slightly behind her.
+
+7.5-10.0s — FINAL "V" POSE: on the final hit all three strike the pose together, facing the camera, and HOLD it until the end:
+  - ZOUITINA in the CENTER: one paw on her hip, the other paw on her forehead, chin up, big smile.
+  - KIM on the LEFT of the frame: his outer (left) arm stretched straight out DIAGONALLY UP to the upper-left; other paw on his hip.
+  - ROBOT on the RIGHT of the frame: its outer (right) arm stretched straight out DIAGONALLY UP to the upper-right; other arm on its hip.
+  - Seen from the front, Kim's arm and the robot's arm form one big "V" shape opening upward, with Zouitina standing in the middle of the V. The zaghrouta rings out; they hold the pose with the glowing minaret behind them.
+
+Vertical 9:16, exactly 10 seconds, full frame with no black bars. Pixar-style 3D animation, warm golden sunset light, crisp K-pop timing. No subtitles, captions, titles, logos, watermarks or on-screen text.
