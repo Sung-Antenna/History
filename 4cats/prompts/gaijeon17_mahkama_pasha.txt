@@ -1,0 +1,43 @@
+NEW TASK: create a brand-new 12-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 12 seconds long.
+
+A SILENT COMEDY (PANTOMIME). NOBODY SAYS ANY WORDS. Only music, sound effects, claps, laughs and gasps without words.
+
+EXACTLY THREE CHARACTERS IN THE WHOLE VIDEO: ZOUITINA, ONE KIM and ONE ROBOT. Only ONE Kim and only ONE robot. Never duplicate any character. No other people.
+
+REFERENCE: the attached picture has TWO parts.
+- TOP photo = the LOCATION: the courtyard of the Mahkama du Pacha in Casablanca, Morocco — white hand-carved plaster arches, slim marble columns, blue-and-white zellige tiles on the lower walls, a carved cedar-wood ceiling, and big teal-green wooden doors in the center. Recreate it in Pixar-style 3D.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left, green kaftan), the small white ROBOT (center) and KIM (right, gat hat and blue hanbok) exactly. IGNORE the background of the bottom picture.
+
+CHARACTERS:
+- ZOUITINA: adult female orange cat, big curly bright orange-red hair, golden-brown eyes with long lashes, gold earrings, emerald-green kaftan with gold embroidery. Soft, graceful, amused expressions. ADULT, not a kitten.
+- KIM (only ONE): adult male orange tabby cat, AMBER-GOLD eyes (NOT green), royal-blue hanbok jacket with a red sash, cream trousers. He starts wearing his black Korean gat hat with ONE peacock feather and a bead strap.
+- ROBOT (only ONE): small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest, two little arms.
+
+PROPS: a carved wooden pasha armchair with red velvet cushions standing in front of the teal doors; a small round red Moroccan FEZ hat with a black tassel; a silver Moroccan teapot; a small tray with two clear tea glasses. The mint tea is warm, NOT hot, NO steam.
+
+LOCATION: ONE place only, the courtyard from the top photo, soft daylight. NO text, letters, numbers, signs or logos anywhere.
+
+MUSIC: playful, pompous Moroccan court music (oud, darbuka, a little brass fanfare) with comic sound effects.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — THE PASHA ARRIVES:
+- 0.0-1.0s: AERIAL view gliding down over the carved cedar roof into the courtyard; Zouitina stands in the middle looking up at the arches, both paws together, amazed.
+- 1.0-3.0s: WIDE: Kim takes off his gat and plops it onto the ROBOT's head — the big gat covers the robot's whole face screen. Kim puts on the small red FEZ instead; it is much too small and sits on top of his head like a cherry. Kim puffs out his chest and sits down proudly in the pasha armchair, chin high. The robot, blinded by the gat, wobbles left and right as a "royal guard".
+
+SHOT 2 — 3.0-6.0s — "CLAP CLAP! BRING TEA!":
+- 3.0-4.0s: MEDIUM on Kim in the armchair: he CLAPS TWICE pompously (loud "clap clap"), then points down at the empty tea glass he is holding — ordering tea.
+- 4.0-6.0s: WIDE: the robot rushes in with the silver teapot, still blinded by the gat, BONKS into a marble column ("bonk!"), spins, recovers, then lifts the teapot HIGH above its head and pours in the elegant Moroccan style — a long golden arc of tea.
+
+SHOT 3 — 6.0-9.0s — THE DIGNITY COLLAPSES:
+- 6.0-7.5s: CLOSE-UP on Kim: the long arc of tea misses his glass and lands exactly INSIDE the little FEZ on top of his head, filling it like a cup. Kim freezes with his serious, dignified face, eyes slowly rolling up.
+- 7.5-9.0s: the fez overflows; tea drips "drip, drip" from the black tassel onto his nose. Cut to Zouitina: she covers her mouth and laughs, holding her tummy (soft and sweet, not mocking).
+
+SHOT 4 — 9.0-12.0s — WHO IS THE REAL PASHA?:
+- 9.0-10.0s: MEDIUM on Zouitina: she gracefully CLAPS TWICE (soft, elegant "clap clap").
+- 10.0-11.0s: the robot lifts the gat off its face — now it can see — its eyes turn into happy half-moons; it rolls to Zouitina, bows, and politely pours tea into her glass, perfectly.
+- 11.0-12.0s: FINAL WIDE: Zouitina now sits in the pasha armchair like a queen, sipping tea elegantly. Kim, still wearing the dripping fez, stands beside her and humbly fans her with his peacock feather. The robot stands between them making a little heart shape with its two hands. Hold this final picture.
+
+Vertical 9:16, exactly 12 seconds, full frame with no black bars. Pixar-style 3D animation, bright soft daylight in the courtyard, expressive comic timing. No subtitles, captions, titles, logos, watermarks or on-screen text.
