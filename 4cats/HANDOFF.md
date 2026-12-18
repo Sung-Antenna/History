@@ -416,3 +416,10 @@ Manus 프롬프트용 영어 묘사:
 - ① v2 1차 영상 0–3.0s(드론·샤아비·턴, 768x1366 → crop 768x1344) + ② `gaijeon16_v2_part23_kpop_finale.txt` 10초(K-pop 솔로 0–6.7s, 킴·로봇 슬라이드 인 ~6.7s, 훅턴, V자 8–10s).
 - xfade/acrossfade 0.25s @2.75s 로 연결 → 12.766s. 제목 3개국어 「شعبي × كيبوب في الدار البيضاء / Chaabi × K-pop in Casablanca / 카사블랑카 샤아비 × K-pop」, 자막 없음.
 - 아쉬움: 킴 팔끝이 화면 왼쪽에 살짝 잘림, 로봇 팔이 짧아 V자가 약함, 연결부에서 카메라 각도가 바뀜.
+
+### 외전 17 — 오늘은 내가 파샤! (마흐카마 두 파샤, 2026-12-18)
+- 프롬프트 `prompts/gaijeon17_mahkama_pasha.txt`, 보드 `reference/board_gaijeon17_mahkama.jpg`. Manus 12.0s 원본.
+- 사용자 요청으로 외전이지만 로봇 대사 자막 2개 (화면 상단 bottom 1400, 로봇이 하단에 있어 가리지 않게):
+  1.5–3.7s 「أوه… لا أرى شيئًا! / Uh-oh… I can't see! / 어, 앞이 안 보여~」
+  4.3–6.1s 「أين الكأس؟ لا أراه! / Where's the glass? I can't see it! / 찻잔이 안 보여~~」
+- 제목 「أنا الباشا اليوم! / Today I'm the Pasha! / 외전 · 오늘은 내가 파샤!」
