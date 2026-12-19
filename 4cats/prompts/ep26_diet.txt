@@ -1,0 +1,52 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and the small white ROBOT EXACTLY. IGNORE Kim and the background: Kim is NOT in this video.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, stubborn, funny, loves sweets. Warm, funny faces. Her shiny SILVER Moroccan teapot stands on a little table near her.
+- GREEN = ZOUITINA (her youngest daughter): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Energetic, cheerful, determined. She NEVER speaks.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- THE ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest, two little arms. It NEVER speaks words (only beeps).
+All three cats are ADULTS. Nobody is a child or a kitten.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-3.3s   — CHAKILITA (pink), close-up
+2) 8.1-10.5s  — HABIBA (red), close-up
+3) 12.1-14.4s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — the family's cozy Moroccan living room: Moroccan sofas with embroidered cushions, colorful carpets, brass lanterns, zellige tiles. On the RIGHT wall: a TALL MIRROR in a carved wooden frame — it is secretly a hidden cupboard door. Next to it, a small table with the silver teapot. NO text, letters, numbers, labels or logos anywhere (no writing on any sweets or boxes).
+
+POSITIONS AND GAZE: in the wide shots HABIBA stands on the RIGHT, in front of the tall mirror. ZOUITINA and the ROBOT always come in from the LEFT (the doorway). When Zouitina looks at Habiba, her eyes turn to the RIGHT.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no French, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.4s — CLOSE-UP of CHAKILITA (pink) on the sofa, a tea glass in her paw; behind her, blurred, Habiba stares at herself in the tall mirror.
+0.2-3.3s — CHAKILITA, amused, to the camera:
+"MA-ma qer-RAT t-DIR r-ri-JIM... men GHED-da, b-HAL DI-ma!"
+[meaning: Mom decided to go on a diet... starting tomorrow, as always!]
+
+SHOT 2 — 3.4-6.0s — WIDE, NO dialogue: Habiba, in front of the tall mirror, sucks in her round belly, lets it go — "boing!" — then makes a dramatic, determined fist. Zouitina bounces in from the LEFT carrying a HUGE bowl of green salad and proudly presents it. Habiba takes it with a brave, fake smile. Zouitina gives a thumbs-up and skips out to the LEFT.
+
+SHOT 3 — 6.0-8.0s — WIDE, NO dialogue, the secret: Habiba looks LEFT... looks RIGHT... puts the salad down on the little table, and gently pushes the edge of the mirror — the mirror swings open like a secret door, revealing shelves PACKED with chocolate cakes, cookies, chebakia and Moroccan sweets, glowing in golden light with a soft angelic "aaah" choir. Her eyes sparkle. She pulls out a BIG chocolate cake.
+
+SHOT 4 — 8.0-10.6s — CLOSE-UP of HABIBA (red) alone, hugging the chocolate cake, a tiny bit of chocolate on her whiskers, guilty but confident, to the camera:
+8.1-10.5s — HABIBA: "ghir HA-di A-kher HEL-wa... w-men GHED-da n-WEL-li khfi-FA b-HAL r-RI-sha!"
+[meaning: This is just the last sweet... and from tomorrow I'll be light as a feather!]
+
+SHOT 5 — 10.6-12.0s — WIDE, NO dialogue, busted: the ROBOT rolls in fast from the LEFT, its blue eyes flash RED, it makes a loud funny alarm beep "wee-woo wee-woo" and points its little arm at the open mirror cupboard full of sweets. Zouitina runs back in from the LEFT and gasps, her paws on her cheeks. Habiba instantly hides the big cake behind her back, grabs ONE tiny lettuce leaf from the salad bowl and holds it up in front of her face as if hiding behind it — the leaf covers only her nose; her chocolate-covered whiskers and the huge cake behind her back are still clearly visible.
+
+SHOT 6 — 12.0-14.5s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+12.1-14.4s — CHAKILITA: "MA-ma bdat r-ri-JIM... ghir l-hel-wi-YAT MA-zal ma-wsel-HA-sh l-KHBAR!"
+[meaning: Mom started the diet... but the sweets haven't heard the news yet!]
+
+SHOT 7 — 14.5-15.0s — WIDE, NO dialogue: Habiba gives the camera a big innocent smile behind the tiny lettuce leaf... then secretly takes another bite of the cake. Zouitina facepalms. The robot's eyes blink back to blue with a tired little sigh-beep. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm home light, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Zouitina never speaks (only a gasp, no words). The robot only beeps. Only the 3 lines above, no extra dialogue.
