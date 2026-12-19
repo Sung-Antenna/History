@@ -1,0 +1,56 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video.
+
+EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. There is only ONE Kim. Never duplicate any character.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, proud of Moroccan traditions, loving. Warm, funny faces. Her shiny SILVER Moroccan teapot stands on the tea table.
+- GREEN = ZOUITINA (her youngest daughter): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Cheerful, giggles. She NEVER speaks.
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST and the LAST line.
+- KIM (only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green). He starts in his usual outfit: black Korean gat hat with ONE peacock feather and a long colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers, white socks, black shoes. In this episode he changes into a cream-white Moroccan DJELLABA; his face, fur, stripes and amber eyes stay exactly the same. He NEVER speaks.
+All four are ADULTS. Nobody is a child or a kitten.
+
+PROPS: a traditional Moroccan men's DJELLABA in cream-white wool, long and loose, with elegant embroidery, long wide sleeves and a POINTED HOOD — it must look authentically Moroccan, NOT like a hanbok. A pair of bright YELLOW leather babouches (backless Moroccan slippers).
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred far in the background with their mouths closed). The wide shots have NO dialogue at all.
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-3.2s   — CHAKILITA (pink), close-up
+2) 7.9-10.1s  — HABIBA (red), close-up
+3) 12.1-14.3s — CHAKILITA (pink), close-up
+
+LOCATION: ONE place — the family's cozy Moroccan living room: Moroccan sofas with embroidered cushions, colorful carpets, brass lanterns, zellige tiles, a low tea table with the silver teapot and tea glasses, and a tall mirror in a carved wooden frame on the RIGHT wall. NO text, letters, numbers or logos anywhere.
+
+POSITIONS AND GAZE: in the wide shots KIM stands in the CENTER of the carpet, HABIBA on the LEFT near the tea table, ZOUITINA on the sofa on the far RIGHT. When Habiba looks at Kim, her eyes turn to the RIGHT.
+
+HOW TO SPEAK (Moroccan Darija, Casablanca accent): each line is written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every line from the FIRST word to the LAST word in this exact order; never reverse the word order. Natural, clear, slightly slow Moroccan family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects. The English in brackets is only the meaning and must NOT be spoken. No English, no French, no Korean, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.3s — CLOSE-UP of CHAKILITA (pink) on the sofa, a tea glass in her paw; behind her, blurred, Habiba holds up the cream djellaba in front of Kim.
+0.2-3.2s — CHAKILITA, amused, to the camera:
+"MA-ma qer-RAT t-'AL-lem KIM l-li-BAS l-magh-RI-bi... wa-LA-kin d-DERS bda b-l-maq-LUB!"
+[meaning: Mom decided to teach Kim Moroccan clothes... but the lesson started upside down!]
+
+SHOT 2 — 3.3-5.5s — WIDE, NO dialogue: Habiba proudly holds the cream djellaba up against Kim like a tailor, then hands it to him together with the yellow babouches, and turns to the tea table to pour tea. Kim takes off his gat and his blue jacket, nods very confidently: "I've got this."
+
+SHOT 3 — 5.5-7.8s — WIDE, NO dialogue, the gag: Kim puts his LEGS into the two long SLEEVES of the djellaba and pulls it up to his waist like TROUSERS; the pointed hood hangs behind his bottom like a little tail bag. Then he slips the yellow babouches onto his two front PAWS like gloves, and strikes a proud model pose. Habiba turns around with the teapot in her paw and FREEZES, her jaw dropping. Zouitina covers her mouth to hold in her laugh.
+
+SHOT 4 — 7.8-10.2s — CLOSE-UP of HABIBA (red) alone, paws on her hips, shocked, looking to the RIGHT toward Kim:
+7.9-10.1s — HABIBA: "ASH had-SHI ya KIM? HA-di jel-LA-ba... MA-shi ser-WAL!"
+[meaning: What is this, Kim? This is a djellaba... not trousers!]
+
+SHOT 5 — 10.2-12.0s — WIDE, NO dialogue: Habiba quickly fixes everything: she pulls the djellaba down over Kim's head the right way, sets the pointed hood on his back and puts the babouches on his FEET. Kim now looks elegant and proud. But then he puts his black gat with the peacock feather back on his head, clasps his paws behind his back, puffs out his chest and walks toward the mirror with a slow, swaying Korean nobleman's walk: feet turned outward, rocking side to side. On the third step, one babouche flies off his foot and lands "plop!" on the tea table. Habiba puts a paw on her forehead. Zouitina giggles.
+
+SHOT 6 — 12.0-14.4s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+12.1-14.3s — CHAKILITA: "KIM LBES l-jel-LA-ba l-magh-ri-BI-ya... wa-LA-kin mshi-YT-u bqat ku-RI-ya!"
+[meaning: Kim put on the Moroccan djellaba... but his walk stayed Korean!]
+
+SHOT 7 — 14.4-15.0s — WIDE, NO dialogue: Kim, one babouche on and one bare foot, keeps proudly swaying his nobleman's walk in front of the mirror, admiring his gat on top of the djellaba. Habiba gives him an exhausted look. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm home light, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim and Zouitina never speak (only a giggle, no words). Only the 3 lines above, no extra dialogue.
