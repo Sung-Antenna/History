@@ -1,0 +1,64 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video.
+
+EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. Only ONE of each. Never duplicate any character. No other people or cats anywhere — the mall is empty except for our family.
+
+REALISM RULES (very important):
+- Objects NEVER move by themselves. Nothing floats, flies, rises or unrolls on its own. A bag or box only moves when a character's paw is holding it.
+- NO empty clothes: no kaftans on hangers, no mannequins, no dresses standing or walking. The only clothes in the video are the clothes the four characters are wearing.
+- No papers, lists, rolls, carpets or banners in the mall.
+- Every character always has both feet on the floor and walks normally.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, a shopping champion with endless energy. Warm, funny faces.
+- GREEN = ZOUITINA (her youngest daughter): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Cheerful. She NEVER speaks (only laughs).
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the FIRST line.
+- BLUE = KIM (Habiba's Korean son-in-law, only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a long colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers, white socks, black shoes. Sweet, patient, then totally exhausted.
+All four are ADULTS. Nobody is a child or a kitten.
+
+PROPS: plain shopping bags in solid colors (white, red, green, pink) and plain shoe boxes — NO writing, NO logos on them.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker. The wide shots have NO words at all (only laughter where written).
+
+SPEAKING ORDER (exactly 3 lines, nobody else speaks):
+1) 0.2-3.4s   — CHAKILITA (pink), close-up, Moroccan Darija
+2) 10.2-11.8s — KIM (blue), close-up, KOREAN
+3) 12.2-13.4s — HABIBA (red), close-up, copying Kim's Korean word with a funny Moroccan accent
+
+LOCATIONS (only two):
+A) 0.0-9.0s — MOROCCO MALL in Casablanca: a huge, bright, modern mall with a shiny white marble floor, glass railings, an escalator, and its famous giant CYLINDRICAL AQUARIUM in the central atrium full of colorful fish. Shop windows are only soft blurred light in the far background. NO shop signs, NO letters, NO logos, NO advertisements, NO text anywhere.
+B) 9.0-15.0s — the family's cozy Moroccan living room at home: a long Moroccan sofa with embroidered cushions, brass lanterns, zellige tiles. NO text anywhere.
+
+HOW TO SPEAK:
+- Moroccan Darija (Chakilita): written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every word in this exact order. Natural, clear, slightly slow Casablanca family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects.
+- Korean (Kim): natural, clear Korean, said loudly and dramatically.
+- The English in brackets is only the meaning and must NOT be spoken. No English, no French, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.5s — CLOSE-UP of CHAKILITA (pink) alone in front of the giant aquarium, colorful fish swimming behind her, to the camera, amused:
+0.2-3.4s — CHAKILITA: "MSHI-na n-tsew-WQU SHWI-ya... w-KIM ma-'REF-sh SHNU kat-'NI SHWI-ya 'and-NA!"
+[meaning: We went shopping for "just a little"... and Kim didn't know what "a little" means for us!]
+
+SHOT 2 — 3.5-6.0s — WIDE, NO dialogue, in front of the aquarium, all four walk toward the camera side by side: Habiba, Zouitina and Chakilita in front, swinging one small bag each, bright and bouncy. Kim walks behind them with a big relaxed smile, holding ONE small bag. Habiba stops, turns, and hands Kim her bag... Zouitina hands him hers... Chakilita hands him hers — one by one, with their paws.
+
+SHOT 3 — 6.0-9.0s — WIDE, NO dialogue, the same corridor a little later (one continuous shot, no montage): the three women walk ahead fresh and happy, each with one new small bag. Behind them, Kim carries a TALL stack of shoe boxes in both arms with many shopping bags hanging from both elbows; the stack wobbles, sweat drips from his forehead, his face is exhausted, and he drags his feet slowly along the marble floor. Habiba turns around and, with her paw, places ONE more shoe box on top of his stack. Kim's knees shake.
+
+SHOT 4 — 9.0-10.1s — WIDE at home, NO dialogue: Kim stumbles in through the front door carrying the stack and the bags, drops everything onto the carpet with a big THUD, and collapses face-up onto the long Moroccan sofa. He stretches both legs out and grabs the soles of his feet with both paws.
+
+SHOT 5 — 10.1-11.9s — CLOSE-UP of KIM (blue) alone, lying on the sofa holding his feet, a hugely dramatic suffering face, gat still on his head:
+10.2-11.8s — KIM (Korean): "아이고! 내 발바닥!" (pronounced: "a-i-GO! nae BAL-ba-dak!")
+[meaning: Ouch! The soles of my feet!]
+
+SHOT 6 — 11.9-13.5s — CLOSE-UP of HABIBA (red) alone, fresh and full of energy, one shopping bag in her paw, tilting her head with curiosity, then trying the funny new word slowly with a Moroccan accent:
+12.2-13.4s — HABIBA: "BAL-ba-DAK?!"
+[meaning: (she repeats Kim's word "balbadak", the soles of the feet)]
+
+SHOT 7 — 13.5-15.0s — WIDE, NO words, only laughter: Kim lies on the sofa holding his feet. Habiba, Zouitina and Chakilita stand next to the sofa, burst out laughing together, holding their tummies. Kim slowly turns his miserable face to the camera with a long, tired look. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, bright mall light then warm home light, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Chakilita speaks Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Habiba only repeats the one Korean word "BAL-ba-DAK". Zouitina never speaks (only laughs). Only the 3 lines above, no extra dialogue.
