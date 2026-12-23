@@ -443,3 +443,10 @@ Manus 프롬프트용 영어 묘사:
 - 프롬프트 `prompts/gaijeon18_sacrecoeur_ears.txt`, 보드 `reference/board_gaijeon18_sacrecoeur.jpg`. Manus 11.54s 원본 그대로 사용, 자막 없음.
 - 제목 「أبراج فوق رؤوسنا! / Twin Tower Ears! / 외전 · 쫑긋! 쌍둥이 탑」
 - 아랍어 제목에 '귀'의 복수형 آذان을 쓰지 않음: 기도 소리 أذان과 헷갈릴 수 있음 (성당 배경).
+
+### EPISODE 28 — 킴, 시장을 통째로 사 오다! (2026-12-23)
+- 프롬프트 `prompts/ep28_grocery.txt`. Manus 15.0s 원본.
+- ⚠️ Manus가 대사를 장면보다 한 칸씩 앞당겨 넣음(하비바 2번 대사가 시장 장면, 킴 한국어가 하비바 클로즈업, 샤킬리타가 킴 클로즈업). ffmpeg로 오디오만 재배치: 4.66–6.91(1.15배속)→9.75, 10.02–11.69→11.75, 11.86–13.41→13.42, 빈자리는 7.0–9.33 배경음.
+- 검증 방법: pip `sherpa-onnx` + GitHub 릴리스의 `sherpa-onnx-whisper-small` 모델로 구간별 음성 인식 (다리자는 대략적으로만 인식되지만 어느 대사인지는 구분 가능).
+- 자막 5개 (Ar/En/Ko). 샤킬리타 컷은 입 모양이 거의 움직이지 않음.
+- 제목 「كيم يعود بالسوق كلّه! / Kim Brings Home the Whole Market! / 킴, 시장을 통째로 사 오다!」
