@@ -1,0 +1,66 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video. Kim's Korean family is NOT in this video.
+
+EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. Only ONE of each. Never duplicate any character. At the market, the sellers are only soft blurred shapes far in the background and never speak.
+
+REALISM RULES: objects never move by themselves; a thing only moves when a character's paw is holding or pushing it. No empty clothes, no mannequins.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, the boss of the house. Warm, funny faces.
+- GREEN = ZOUITINA (her youngest daughter): adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Playful. She NEVER speaks (only laughs).
+- PINK = CHAKILITA (the narrator): adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic. She speaks the LAST line.
+- BLUE = KIM (Habiba's Korean son-in-law, only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a long colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers, white socks, black shoes. Sweet, eager, always pretends he understood.
+All four are ADULTS. Nobody is a child or a kitten.
+
+PROPS: a small paper shopping list with a few handwritten squiggly lines (NOT readable, no real letters). A wooden market cart on two big wheels, piled high with watermelons, pumpkins, green peppers, eggplants, oranges and a giant bunch of fresh mint — but NO potatoes and NO tomatoes in it.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT: every line is spoken in its own CLOSE-UP that shows ONLY the speaker (the others may be blurred in the background with their mouths closed). The wide shots have NO words at all.
+
+SPEAKING ORDER (exactly 4 lines, nobody else speaks):
+1) 0.2-3.5s   — HABIBA (red), close-up, Moroccan Darija
+2) 9.6-11.2s  — HABIBA (red), close-up, Moroccan Darija
+3) 11.4-12.8s — KIM (blue), close-up, KOREAN
+4) 13.0-14.7s — CHAKILITA (pink), close-up, Moroccan Darija
+
+LOCATIONS (only two):
+A) the family's cozy Moroccan living room: Moroccan sofa with embroidered cushions, carpets, brass lanterns, zellige tiles, an arched front door.
+B) 4.6-8.0s — a lively, colorful Moroccan popular vegetable market (souk): wooden stalls under striped awnings, crates and baskets overflowing with colorful vegetables and fruit, warm sunlight.
+NO text, letters, numbers, signs or logos anywhere.
+
+HOW TO SPEAK:
+- Moroccan Darija (Habiba, Chakilita): written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every word in this exact order; never reverse the word order. Natural, clear, slightly slow Casablanca family speech; NOT Modern Standard Arabic, NOT Egyptian or other dialects.
+- Korean (Kim): natural, clear, nervous Korean.
+- The English in brackets is only the meaning and must NOT be spoken. No English, no French, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.6s — CLOSE-UP of HABIBA (red) alone in the living room, holding up the little shopping list, serious and bossy, looking to the RIGHT (toward Kim):
+0.2-3.5s — HABIBA: "KIM, SIR JIB LI-ya mti-SHA, ba-TA-ta, khi-ZU w-BSEL-la... w-RED BA-lek t-NSA SHI HA-ja!"
+[meaning: Kim, go get me tomatoes, potatoes, carrots and onions... and careful not to forget anything!]
+
+SHOT 2 — 3.6-4.6s — MEDIUM, NO dialogue: Habiba hands the list to Kim. Kim nods very confidently, gives a big thumbs-up — holding the list UPSIDE DOWN without noticing.
+
+SHOT 3 — 4.6-8.0s — WIDE at the market, NO dialogue, soft market sounds and funny music: Kim stands in front of a vegetable stall, turns the list upside down, sideways, back again, scratching his head under his gat. Then he gives up and happily points at EVERYTHING: he loads a watermelon, a pumpkin, peppers, eggplants, oranges and a giant bunch of mint into a wooden market cart, higher and higher... then grabs the cart's handles and proudly pushes the whole overflowing cart away.
+
+SHOT 4 — 8.0-9.5s — WIDE in the living room, NO dialogue: the front door opens and Kim proudly pushes the ENTIRE overflowing market cart into the living room. Habiba's jaw drops. Zouitina covers her mouth. Habiba digs through the pile with both paws, lifting out a watermelon, a pumpkin, a bunch of mint... no potatoes, no tomatoes.
+
+SHOT 5 — 9.5-11.3s — CLOSE-UP of HABIBA (red) alone, holding a pumpkin, staring to the RIGHT in total disbelief:
+9.6-11.2s — HABIBA: "ASH had-SHI a KIM? FIN hi-YA l-ba-TA-ta w-l-mti-SHA?!"
+[meaning: What is all this, Kim? Where are the potatoes and the tomatoes?!]
+
+SHOT 6 — 11.3-12.9s — CLOSE-UP of KIM (blue) alone, smiling nervously, both paws raised defensively, a sweat drop on his forehead:
+11.4-12.8s — KIM (Korean): "저는 최선을 다했어요!" (pronounced: "jeo-neun choe-seo-neul da-HAE-sseo-yo!")
+[meaning: I did my best!]
+
+SHOT 7 — 12.9-14.8s — CLOSE-UP of CHAKILITA (pink) alone, calm, a knowing sarcastic smile, to the camera:
+13.0-14.7s — CHAKILITA: "sif-TAT-u y-SHRI l-KHOD-ra... RJE' LI-na b-SSUQ KA-mel!"
+[meaning: She sent him to buy vegetables... he came back with the whole market!]
+
+SHOT 8 — 14.8-15.0s — WIDE, NO dialogue: Habiba holds her head with both paws; Kim proudly presents the giant bunch of mint; Zouitina laughs behind them. Funny musical sting and cut.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm home light and sunny market light, smooth camera, expressive faces, exaggerated funny reactions, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Zouitina never speaks (only laughs). Only the 4 lines above, no extra dialogue.
