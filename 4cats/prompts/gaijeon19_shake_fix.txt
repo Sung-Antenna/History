@@ -1,0 +1,15 @@
+NEW TASK: create a brand-new 5-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files.
+
+REFERENCE: the attached picture is the FIRST FRAME of the scene. Start from exactly this picture: same beach, same sunset light, same characters, same clothes, same sizes. EXACTLY THREE CHARACTERS: ONE Kim (cream djellaba, hood up with a bit of green seaweed, already wet), ONE Zouitina (green kaftan, curly orange-red hair, completely DRY at the start), ONE small white robot. No other people. Never duplicate anyone.
+
+THE ONLY ACTION: the wet robot SHAKES itself like a wet dog and DRENCHES everyone. NOBODY SAYS ANY WORDS. Only sound effects, a gasp and giggles.
+
+CAMERA: ONE continuous shot, fixed, facing them, all three fully visible the whole time. No cuts, no close-ups.
+
+0.0-1.0s — The robot rolls to the middle between Kim and Zouitina, turns to face the camera and stops. Zouitina smiles, dry and fluffy. Its eyes squeeze shut.
+1.0-3.0s — THE BIG SHAKE: the robot shakes its WHOLE BODY VERY VIOLENTLY left-right-left-right, head and arms wobbling, a huge motion blur. A MASSIVE burst of water sprays out in every direction in slow motion — big shiny drops and sheets of water filling the frame, glittering in the sunset, hitting Zouitina and Kim right in the face. Loud "brrrr-SPLOOSH!"
+3.0-5.0s — The spray falls. Zouitina is now SOAKED: her big curls hang flat and dripping straight down, water running off her nose and kaftan, eyes wide, ears drooping. Kim, drenched again, blinks. The robot's eyes open into happy half-moons. Then Zouitina and Kim look at each other and burst into giggles.
+
+Vertical 9:16, exactly 5 seconds, full frame with no black bars. Pixar-style 3D animation, warm orange sunset light, big dramatic water effects. No subtitles, captions, titles, logos, watermarks or on-screen text.
