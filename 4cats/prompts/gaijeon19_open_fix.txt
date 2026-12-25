@@ -1,0 +1,17 @@
+NEW TASK: create a brand-new 5-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files.
+
+REFERENCE: the attached picture has TWO scenes side by side. It is a reference only; the video is ONE single full-screen 9:16 scene, never split.
+- LEFT picture = the STARTING COMPOSITION: copy the camera angle, the beach, the sunset light and where Kim and Zouitina stand, and copy Kim's black GAT hat with the peacock feather and bead strap.
+- RIGHT picture = KIM'S CORRECT CLOTHES: the CREAM-WHITE Moroccan djellaba with a pointed hood and a dark red sash. IMPORTANT: Kim does NOT wear the blue hanbok jacket from the left picture. Kim wears the cream djellaba from the first frame to the last.
+
+EXACTLY TWO CHARACTERS: ONE Kim (orange tabby cat, forehead stripes, AMBER-GOLD eyes, cream djellaba, black gat) and ONE Zouitina (green kaftan, curly orange-red hair). No robot, no other people. Never duplicate anyone. NOBODY SAYS ANY WORDS.
+
+CAMERA: ONE continuous shot, fixed, both fully visible. No cuts.
+
+0.0-0.8s — Kim strikes a proud heroic pose next to Zouitina, chest out, chin up, the black gat on his head, the djellaba hood DOWN on his back.
+0.8-2.0s — WHOOSH! A strong gust of wind snatches the gat off his head; it spins away over the sea and out of the frame. The same gust flips the djellaba HOOD up onto his head. Kim slaps both paws on his head, eyes huge, mouth open. Zouitina watches the hat fly away, surprised.
+2.0-5.0s — Kim keeps holding his hooded head and looks out to sea in panic; Zouitina looks at him.
+
+Vertical 9:16, exactly 5 seconds, full frame with no black bars. Pixar-style 3D animation, warm orange sunset light, fast comic timing. No subtitles, captions, titles, logos, watermarks or on-screen text.
