@@ -99,3 +99,13 @@ export const TitleOverlay: React.FC<OpeningProps> = ({ number, titleAr, titleKo,
     </AbsoluteFill>
   );
 };
+
+/** Small title badge that stays at the top while the video plays from its first frame. */
+export const PinnedTitle: React.FC<OpeningProps> = (p) => (
+  <AbsoluteFill style={{ pointerEvents: "none" }}>
+    <AbsoluteFill style={{ height: 420, background: "linear-gradient(180deg, rgba(20,6,10,0.65) 0%, rgba(20,6,10,0.45) 65%, rgba(20,6,10,0) 100%)" }} />
+    <AbsoluteFill style={{ alignItems: "center", top: 100 }}>
+      <EpisodeBadge {...p} scale={0.85} />
+    </AbsoluteFill>
+  </AbsoluteFill>
+);

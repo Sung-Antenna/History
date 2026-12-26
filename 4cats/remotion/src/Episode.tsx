@@ -2,7 +2,7 @@ import React from "react";
 import { AbsoluteFill, OffthreadVideo, Sequence, staticFile } from "remotion";
 import { Cue, Subtitles, SubtitleStyle } from "./components/Subtitles";
 import { Ending, ENDING_FRAMES } from "./Ending";
-import { Opening, OPENING_FRAMES, TitleOverlay } from "./Opening";
+import { Opening, OPENING_FRAMES, PinnedTitle, TitleOverlay } from "./Opening";
 import { COLORS, FPS } from "./theme";
 
 export type EpisodeProps = {
@@ -18,8 +18,9 @@ export type EpisodeProps = {
   video: string;
   /** length of the episode video in seconds */
   videoSeconds: number;
-  /** "card" = 2 s title card before the video, "overlay" = title banner over the first 2.5 s, "none" */
-  opening: "card" | "overlay" | "none";
+  /** "card" = 2 s title card before the video, "overlay" = title banner over the first 2.5 s,
+   *  "pinned" = small title badge kept at the top for the whole video (fast-paced side stories), "none" */
+  opening: "card" | "overlay" | "pinned" | "none";
   ending: boolean;
   nextTeaserAr?: string;
   nextTeaserKo?: string;
@@ -45,6 +46,7 @@ export const Episode: React.FC<EpisodeProps> = (p) => {
         {/* source clips are 768x1344; cover-fit to 1080x1920 */}
         <OffthreadVideo src={staticFile(p.video)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         <Subtitles cues={p.cues} style={p.subtitles} />
+        {p.opening === "pinned" && <PinnedTitle number={p.number} titleAr={p.titleAr} titleKo={p.titleKo} titleEn={p.titleEn} labelAr={p.labelAr} labelKo={p.labelKo} />}
         {p.opening === "overlay" && <TitleOverlay number={p.number} titleAr={p.titleAr} titleKo={p.titleKo} titleEn={p.titleEn} labelAr={p.labelAr} labelKo={p.labelKo} />}
       </Sequence>
 
