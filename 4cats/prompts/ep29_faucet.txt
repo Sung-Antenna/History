@@ -1,17 +1,18 @@
 NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
 
-Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long. The final gag (SHOT 6) MUST be included.
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long. The final gag (SHOT 6: Kim and the robot's V signs, then the water blast) MUST be included.
 
-REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video. Kim's Korean family is NOT in this video.
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left), KIM and the small white ROBOT EXACTLY. IGNORE the background. Kim's Korean family is NOT in this video.
 
-EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. Only ONE of each. Never duplicate any character.
+EXACTLY FIVE CHARACTERS: Habiba, Zouitina, Chakilita, ONE Kim and ONE small robot (the robot appears ONLY in the last shot). Only ONE of each. Never duplicate any character.
 
 HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
 - RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, bossy, warm funny faces.
 - GREEN = ZOUITINA: adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Playful. She NEVER speaks.
 - PINK = CHAKILITA: adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic.
 - BLUE = KIM (only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers. Friendly, overconfident. He wears the SAME clothes and gat in every shot, even when soaking wet.
-All four are ADULTS.
+- THE ROBOT (only ONE): small cute white robot on wheels, black face screen with glowing BLUE eyes, a colorful zellige star on its chest, two little arms. It NEVER speaks words (only beeps).
+The four cats are ADULTS.
 
 THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT, AND THE VOICE MUST MATCH THE PICTURE: each line is heard ONLY while that speaker's own CLOSE-UP is on screen, with lip-sync. Never start a line before its speaker's close-up appears. Shots without a line have NO words at all.
 
@@ -50,10 +51,10 @@ SHOT 5 — 10.2-13.0s — CLOSE-UP of CHAKILITA (pink), calm and dry, a knowing 
 10.4-12.9s — CHAKILITA: "kan GHIR ro-BI-ni kay-SER-reb... w-LLA 'AND-na A-qua PARK fd-DAR!"
 [meaning: It was just a dripping faucet... now we have a water park at home!]
 
-SHOT 6 — 13.0-15.0s — MEDIUM of KIM standing soaked beside the faucet, NO words:
-  - 13.0-13.9s: Kim smiles proudly at the camera and raises one paw with a clear VICTORY "V" sign, as if he saved the day.
-  - 13.9-15.0s: WITHOUT WARNING the faucet BLASTS a powerful jet of water straight into his face! His eyes go huge, his gat tilts, the "V" paw stays frozen in the air. SPLOOSH sound. End immediately on this shocked face.
+SHOT 6 — 13.0-15.0s — MEDIUM of KIM standing soaked beside the faucet with the ROBOT right next to him, both fully visible, NO words:
+  - 13.0-13.9s: the ROBOT rolls in beside Kim. Kim smiles proudly at the camera and raises one paw with a clear VICTORY "V" sign; at the SAME moment the robot raises its little hand with a matching "V" sign, its eyes turning into happy half-moons with a cheerful "beep-beep!". Two proud heroes side by side.
+  - 13.9-15.0s: WITHOUT WARNING the faucet BLASTS a powerful jet of water straight into BOTH of their faces! Kim's eyes go huge and his gat tilts; the robot's eyes turn into spinning spirals; both "V" signs stay frozen in the air. SPLOOSH sound. End immediately on these two shocked faces.
 
 Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, spectacular water splashes, warm light, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
 
-LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Zouitina never speaks. Only the 4 lines above, no extra dialogue.
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Zouitina never speaks. The robot only beeps. Only the 4 lines above, no extra dialogue.
