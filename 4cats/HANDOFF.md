@@ -459,3 +459,8 @@ Manus 프롬프트용 영어 묘사:
 - 물벼락 구조(`gaijeon19_splash_rescue.txt`, shake/open 수정 프롬프트)는 사용하지 않음.
 - 제목 「النورس لصّ المقرمشات! / The Snack Thief! / 외전 · 새우깡 도둑 갈매기」
 - 그 고양이는 **엑스트라 고양이 No.1**로 저장: `reference/extra_cat_no1.png` + 설명 `reference/extra_cat_no1.txt`.
+
+### EPISODE 29 — 킴의 수도꼭지 수리 대참사! (2026-12-26)
+- 프롬프트 `prompts/ep29_faucet.txt`(로봇도 마지막 V 사인). Manus 15.083s 원본 그대로, 대사 4개 모두 장면과 일치(음성 인식 확인).
+- "목소리는 그 캐릭터의 클로즈업에서만" 규칙을 넣으니 대사 밀림이 없었음 → 이후 프롬프트에도 유지.
+- 자막 6개 (Ar/En/Ko). 제목 「كيم يُصلح الصنبور! / Kim Fixes the Faucet!」
