@@ -1,0 +1,59 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long. The final gag (SHOT 6) MUST be included.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video. Kim's Korean family is NOT in this video.
+
+EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. Only ONE of each. Never duplicate any character.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, bossy, warm funny faces.
+- GREEN = ZOUITINA: adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. Playful. She NEVER speaks.
+- PINK = CHAKILITA: adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, elegant, sarcastic.
+- BLUE = KIM (only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers. Friendly, overconfident. He wears the SAME clothes and gat in every shot, even when soaking wet.
+All four are ADULTS.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT, AND THE VOICE MUST MATCH THE PICTURE: each line is heard ONLY while that speaker's own CLOSE-UP is on screen, with lip-sync. Never start a line before its speaker's close-up appears. Shots without a line have NO words at all.
+
+SPEAKING ORDER (exactly 4 lines):
+1) 0.2-3.3s    — HABIBA (red), close-up, Moroccan Darija
+2) 3.6-5.2s    — KIM (blue), close-up, KOREAN
+3) 8.2-10.1s   — HABIBA (red), close-up, Moroccan Darija
+4) 10.4-12.9s  — CHAKILITA (pink), close-up, Moroccan Darija
+
+LOCATION: ONE place only — a beautiful traditional Moroccan kitchen: colorful zellige tile walls, carved wooden cabinets, a ceramic sink with a brass faucet, a tajine pot and a silver teapot on the counter, warm daylight. NO text, letters, numbers, signs or logos anywhere.
+
+REALISM RULES: objects never move by themselves; only the water and the characters move. The water is playful, never dangerous.
+
+HOW TO SPEAK:
+- Moroccan Darija (Habiba, Chakilita): written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every word in this exact order. Natural, clear, slightly slow Casablanca family speech; NOT Modern Standard Arabic, NOT other dialects.
+- Korean (Kim): natural, clear, confident Korean.
+- The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.4s — CLOSE-UP of HABIBA (red) beside the faucet that drips "plink, plink" into the sink; she points at it, annoyed, looking to the RIGHT toward Kim:
+0.2-3.3s — HABIBA: "KIM, A-ji SEL-lah LI-ya had r-ro-BI-ni, rah gha-DI ykh-REJ LI-ya l-MA mn l-HIT!"
+[meaning: Kim, come fix this faucet for me, or water will come bursting out of the wall!]
+
+SHOT 2 — 3.4-5.4s — CLOSE-UP of KIM (blue) holding a small red toolbox, smiling confidently, giving a big thumbs-up:
+3.6-5.2s — KIM (Korean): "걱정 마세요! 제가 고칠게요!" (pronounced: "geok-jeong ma-se-yo! je-ga go-chil-ge-yo!")
+[meaning: Don't worry! I'll fix it!]
+
+SHOT 3 — 5.4-8.0s — WIDE, NO words, only splashing and gasps: Kim kneels at the faucet and twists it with a big wrench... too far! A giant JET of water bursts from the faucet like a fountain. Kim is drenched, Zouitina jumps back with a silent scream, Habiba shields her hair and red kaftan with her paws, water floods across the floor and counter.
+
+SHOT 4 — 8.0-10.2s — CLOSE-UP of HABIBA (red), wet and outraged, water dripping from her glasses, looking to the RIGHT at Kim:
+8.2-10.1s — HABIBA: "WASH SEL-lah-TIH w-LLA fteh-TI LI-na l-BHAR?!"
+[meaning: Did you fix it, or did you open the sea on us?!]
+
+SHOT 5 — 10.2-13.0s — CLOSE-UP of CHAKILITA (pink), calm and dry, a knowing sarcastic smile, to the camera, the flooded kitchen blurred behind her:
+10.4-12.9s — CHAKILITA: "kan GHIR ro-BI-ni kay-SER-reb... w-LLA 'AND-na A-qua PARK fd-DAR!"
+[meaning: It was just a dripping faucet... now we have a water park at home!]
+
+SHOT 6 — 13.0-15.0s — MEDIUM of KIM standing soaked beside the faucet, NO words:
+  - 13.0-13.9s: Kim smiles proudly at the camera and raises one paw with a clear VICTORY "V" sign, as if he saved the day.
+  - 13.9-15.0s: WITHOUT WARNING the faucet BLASTS a powerful jet of water straight into his face! His eyes go huge, his gat tilts, the "V" paw stays frozen in the air. SPLOOSH sound. End immediately on this shocked face.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, spectacular water splashes, warm light, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Zouitina never speaks. Only the 4 lines above, no extra dialogue.
