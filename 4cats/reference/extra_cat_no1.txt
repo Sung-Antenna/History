@@ -1,0 +1,9 @@
+엑스트라 고양이 No.1
+- 첫 등장: 외전 19 「새우깡 도둑 갈매기」 마지막 장면 (Manus가 의도 없이 추가, 사용자가 웃음 포인트로 채택)
+- 레퍼런스 이미지: reference/extra_cat_no1.png (영상에서 잘라 확대한 것이라 화질은 부드러운 편)
+
+프롬프트에 붙여넣는 설명 (영어):
+- EXTRA CAT No.1: a small chubby brown tabby KITTEN, clearly smaller than everyone else; dark-brown fur with a cream muzzle and chin, a fluffy round curly dark-brown tuft of hair on top and back of the head, thick dark eyebrows, big dark eyes, pink nose, a thick ringed tail (dark brown and light stripes); wears a green short-sleeved top with a small pink embroidered neckline and purple shorts; bare paws. Curious, cheeky, appears unexpectedly. Never speaks. Only ONE of this kitten.
+
+주의: 기존 프롬프트의 "All are ADULTS. Nobody is a child or a kitten." 문장은 이 캐릭터가 나오는 편에서는
+"Everyone is an adult EXCEPT Extra Cat No.1, who is a little kitten."로 바꿔야 함.

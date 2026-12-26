@@ -458,3 +458,4 @@ Manus 프롬프트용 영어 묘사:
 - 빠른 템포 외전용으로 `opening: "pinned"` 추가: 오프닝 카드 없이 상단에 3개 국어 제목 고정.
 - 물벼락 구조(`gaijeon19_splash_rescue.txt`, shake/open 수정 프롬프트)는 사용하지 않음.
 - 제목 「النورس لصّ المقرمشات! / The Snack Thief! / 외전 · 새우깡 도둑 갈매기」
+- 그 고양이는 **엑스트라 고양이 No.1**로 저장: `reference/extra_cat_no1.png` + 설명 `reference/extra_cat_no1.txt`.
