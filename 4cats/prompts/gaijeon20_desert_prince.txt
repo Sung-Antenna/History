@@ -1,38 +1,33 @@
-NEW TASK: create a brand-new 15-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+NEW TASK: create a brand-new 14-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
 
-Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long.
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 14 seconds long.
 
-A CINEMATIC SILENT COMEDY. NOBODY SAYS ANY WORDS. Only faces, paws and body language, with music, camel sounds and giggles.
+A SIMPLE, CINEMATIC SILENT COMEDY. NOBODY SAYS ANY WORDS. Only faces, paws and body language, with music, camel sounds and giggles. Only FIVE shots — keep each one calm and clear.
 
 CHARACTERS — EXACTLY: ONE KIM, ONE ZOUITINA, ONE small ROBOT and ONE CAMEL. Only ONE of each. Never duplicate anyone. No other people or animals.
 
 REFERENCE: the attached picture has TWO parts.
-- TOP photo = the LOCATION: a huge white-gold sand dune with wind ripples, curving into a deep blue Atlantic lagoon (Dakhla, southern Morocco). Recreate it in Pixar-style 3D, but lit by a warm GOLDEN SUNSET: golden sand, deep blue sea, orange-pink sky, low sun.
-- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left, green kaftan), the small white ROBOT (center) and KIM (right, black gat hat and blue hanbok) exactly. IGNORE the background of the bottom picture.
+- TOP photo = the LOCATION: a huge white-gold sand dune with wind ripples curving into a deep blue Atlantic lagoon (Dakhla, southern Morocco). Recreate it in Pixar-style 3D, lit by a warm GOLDEN SUNSET: golden sand, deep blue sea, orange-pink sky, low sun.
+- BOTTOM picture = CHARACTER REFERENCE. Copy ZOUITINA (left, green kaftan), the small white ROBOT (center) and KIM (right) exactly, including all clothes. IGNORE the background of the bottom picture.
 
-- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black gat hat with ONE peacock feather and a bead strap, royal-blue hanbok with a red sash, cream trousers, PLUS a flowing golden-yellow "desert prince" CAPE on his shoulders. SAME clothes from the first frame to the last.
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), his Korean outfit exactly as in the reference: black GAT hat with ONE peacock feather and a bead strap, royal-blue hanbok jacket with a red sash, cream trousers. NO cape, NO costume change. The gat stays on his head in every shot.
 - ZOUITINA: adult female orange cat, big curly orange-red hair, golden-brown eyes, emerald-green kaftan with gold embroidery.
 - ROBOT: small cute white robot on wheels, black face screen with glowing BLUE eyes, zellige star on its chest.
-- CAMEL: one big friendly golden-brown camel with long eyelashes, a colorful Moroccan saddle blanket with tassels, and a lead rope. A normal camel: it does not talk or wear clothes.
+- CAMEL: one big friendly golden-brown camel with long eyelashes, a colorful Moroccan saddle blanket with tassels. A normal camel: it does not talk or wear clothes.
+- PARASOL: one elegant small Moroccan parasol, red with a golden fringe, always held in the robot's hand.
 
-REALISM RULES: things move only because of the wind, a paw, or the camel's mouth. Nothing floats by itself.
-
-MUSIC: grand, epic desert music (oud, frame drum) that turns playful and cheeky when the comedy starts; camel grunts, a wet camel raspberry "pffrrt", giggles.
+MUSIC: warm, wide desert music (oud and frame drum) with a playful touch; camel grunts, one cheeky camel snort, a soft magical hum when the robot floats, giggles.
 
 SHOT LIST:
 
-SHOT 1 — 0.0-3.0s — EPIC DRONE SHOT, VERY WIDE: the camera flies low over the sparkling blue Atlantic, rises up over the golden dune and reveals the sunset; far below on the ridge, tiny silhouettes: Kim leading the camel, Zouitina and the robot. The camera keeps gliding down toward them. One continuous movement.
+SHOT 1 — 0.0-3.0s — EPIC DRONE SHOT, VERY WIDE: the camera flies low over the sparkling blue sea, rises over the golden dune and reveals the sunset, then glides down toward the ridge where Kim, Zouitina, the robot and the camel stand. One smooth continuous movement.
 
-SHOT 2 — 3.0-5.0s — WIDE, LOW ANGLE: Kim strikes a majestic "desert prince" pose in front of the camel, chin high, cape flowing in the wind. The robot holds a tiny sunshade over him like a royal servant. Dune, sea and sunset fill the frame.
+SHOT 2 — 3.0-6.0s — MEDIUM: Kim steps up confidently and reaches out to pat the camel's nose. The camel lifts its chin high, turns its head completely away and gives a haughty "hmph!" snort that makes Kim's gat strap swing. Kim's paw stays frozen in the air.
 
-SHOT 3 — 5.0-7.0s — MEDIUM: Kim proudly reaches up to pat the camel's nose. The camel turns its head away, snorts and blows a wet raspberry right in Kim's face. Kim freezes, blinking.
+SHOT 3 — 6.0-10.0s — WIDE: Zouitina walks up smiling. The camel turns to her and BOWS: it bends its front legs, kneels down on the sand and lowers its long neck politely in front of her, like a royal servant. Zouitina giggles and touches its head. At the same time the ROBOT, holding the parasol, lifts off and FLOATS gently up into the air (a soft blue glow under its wheels) and holds the parasol over Zouitina's head to shade her.
 
-SHOT 4 — 7.0-9.0s — MEDIUM: Zouitina walks up with a shy smile. The camel instantly melts: it lowers its big head, flutters its eyelashes and nuzzles her cheek lovingly. Zouitina giggles and hugs its nose. The robot quietly moves its sunshade over to Zouitina.
+SHOT 4 — 10.0-12.0s — CLOSE-UP of KIM alone: a huge, funny JEALOUS face — eyes narrowed, cheeks puffed, ears flat under the gat, whiskers twitching, arms crossed, slowly raising one eyebrow. Hold it.
 
-SHOT 5 — 9.0-11.0s — CLOSE-UP of KIM alone, the key moment: a huge JEALOUS face — eyes narrowed, cheeks puffed, ears flat, whiskers twitching, arms crossed, one eyebrow slowly rising. Hold it.
+SHOT 5 — 12.0-14.0s — VERY WIDE CINEMATIC, the camera pulling back and up like a drone: in the golden sunset, Zouitina sits on the camel like a queen, the robot floats beside her holding the parasol over her, and Kim walks behind alone with arms crossed, pouting. Golden dune, blue sea and the setting sun all in one frame. Hold this final picture.
 
-SHOT 6 — 11.0-12.5s — MEDIUM: the camel peeks at Kim, takes the gat off Kim's head with its lips, and flips it onto its OWN head. Kim grabs his bare head in shock.
-
-SHOT 7 — 12.5-15.0s — VERY WIDE CINEMATIC, the camera pulling back and up like a drone: in the golden sunset, Zouitina rides the camel like a true desert PRINCESS, the camel proudly wearing Kim's gat; Kim walks in front pulling the lead rope like a humble camel guide, pouting, cape dragging in the sand; the robot rolls behind holding the sunshade. Golden dune, blue sea and the setting sun all in one frame. Hold this final picture.
-
-Vertical 9:16, exactly 15 seconds, full frame with no black bars. Pixar-style 3D animation, cinematic golden-hour light, expressive faces. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+Vertical 9:16, exactly 14 seconds, full frame with no black bars. Pixar-style 3D animation, cinematic golden-hour light, expressive faces. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
