@@ -464,3 +464,8 @@ Manus 프롬프트용 영어 묘사:
 - 프롬프트 `prompts/ep29_faucet.txt`(로봇도 마지막 V 사인). Manus 15.083s 원본 그대로, 대사 4개 모두 장면과 일치(음성 인식 확인).
 - "목소리는 그 캐릭터의 클로즈업에서만" 규칙을 넣으니 대사 밀림이 없었음 → 이후 프롬프트에도 유지.
 - 자막 6개 (Ar/En/Ko). 제목 「كيم يُصلح الصنبور! / Kim Fixes the Faucet!」
+
+### 외전 20 — 낙타의 선택 (다클라 모래언덕, 2026-12-27)
+- 프롬프트 `prompts/gaijeon20_desert_prince.txt`(단순화한 5장면판), 보드 `reference/board_gaijeon20_desert.jpg`. Manus 14.0s 원본, pinned 제목.
+- 사용자 선호: 장면 수 적게, 킴은 한복·갓 유지(왕자 변장 X).
+- 제목 「الجمل يختار! / The Camel's Choice! / 외전 · 낙타의 선택」
