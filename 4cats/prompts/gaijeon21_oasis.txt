@@ -1,6 +1,6 @@
 NEW TASK: create a brand-new 14-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
 
-Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 14 seconds long.
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. SHOT 6 is a lick on the side of the head, NEVER a kiss. The video MUST be a full 14 seconds long.
 
 A SIMPLE, CINEMATIC SILENT COMEDY. NOBODY SAYS ANY WORDS. Only faces, paws and body language, with music, camel sounds, splashes and giggles.
 
@@ -32,6 +32,12 @@ SHOT 3 — 5.0-7.5s — MEDIUM: the little KITTEN pops up cutely on the sand in 
 
 SHOT 4 — 7.5-10.0s — Kim is launched off the camel by the sudden stop and flies in an arc. The camera follows him and REVEALS a beautiful hidden turquoise OASIS between the dunes: clear blue water, green palm trees, sparkling light. SPLASH! Kim lands in the water.
 
-SHOT 5 — 10.0-14.0s — WIDE then closer: the camel happily dips its head and drinks; Zouitina arrives and claps with joy, the robot floats beside her with the parasol, eyes in happy half-moons. Kim sits up in the shallow water, soaked, gat tilted — and the camel leans over and gives him a big friendly LICK on the cheek. Kim blinks, then breaks into a happy smile; the kitten gives a big thumbs-up. Hold this happy final picture in the golden sunset.
+SHOT 5 — 10.0-12.0s — WIDE of the oasis: the camel happily drinks on the LEFT, ONE Zouitina stands on the RIGHT clapping with joy, the robot floats above her with the parasol, eyes in happy half-moons. Kim sits up in the shallow water in the CENTER, soaked, gat tilted.
+
+SHOT 6 — 12.0-14.0s — CLOSE MEDIUM of ONLY Kim, the camel's head and the little kitten (Zouitina and the robot are NOT in this shot). Kim sits facing the camera. The camel comes from BEHIND Kim's shoulder and gives ONE big slurp up the OUTER side of his cheek and ear, tipping his gat sideways. Kim scrunches one eye shut and giggles with his mouth facing the camera, far from the camel's mouth; the kitten gives a big thumbs-up. Hold this happy picture.
+
+VERY IMPORTANT — NO KISS: the camel's mouth and tongue NEVER touch or come close to Kim's mouth or nose. Kim never turns his face toward the camel and never puckers his lips. Their faces are never mouth-to-mouth. It is only a silly animal slurp on the side of the head.
+
+VERY IMPORTANT — ONE ZOUITINA: there is exactly ONE green-kaftan cat in the whole video. No second Zouitina behind the camel or in the background.
 
 Vertical 9:16, exactly 14 seconds, full frame with no black bars. Pixar-style 3D animation, cinematic golden-hour light, expressive faces. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
