@@ -1,0 +1,37 @@
+NEW TASK: create a brand-new 14-second VIDEO from scratch (moving pictures AND sound together), as one single MP4 file. This is NOT an audio-only task and NOT an edit of another video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 14 seconds long.
+
+A SIMPLE, CINEMATIC SILENT COMEDY. NOBODY SAYS ANY WORDS. Only faces, paws and body language, with music, camel sounds, splashes and giggles.
+
+CHARACTERS — EXACTLY: ONE KIM, ONE ZOUITINA, ONE small ROBOT, ONE CAMEL and ONE little KITTEN (the camel keeper). Only ONE of each. Never duplicate anyone. No other people or animals.
+
+REFERENCE: the attached picture is a grid of FOUR reference pictures. It is a reference only: the video is ONE full-screen 9:16 scene, never split.
+- TOP LEFT: copy the CAMEL (with its colorful saddle) and KIM exactly.
+- TOP RIGHT: copy ZOUITINA (green kaftan), the ROBOT floating with its blue glow and the red parasol exactly.
+- BOTTOM LEFT: copy the little KITTEN exactly.
+- BOTTOM RIGHT: the LOCATION and light: golden sand dunes beside a deep blue sea at sunset.
+
+- KIM: adult male orange tabby cat, AMBER-GOLD eyes (NOT green), black gat hat with ONE peacock feather and bead strap, royal-blue hanbok jacket with red sash, cream trousers. SAME clothes in every shot, even when wet.
+- ZOUITINA: adult female orange cat, curly orange-red hair, emerald-green kaftan with gold embroidery.
+- ROBOT: small white robot on wheels, black face screen with blue eyes, zellige star on chest; it floats with a soft blue glow, holding the red parasol.
+- CAMEL: one big friendly golden-brown camel with long eyelashes. A normal camel: it does not talk.
+- KITTEN (camel keeper): a small chubby brown tabby KITTEN, clearly smaller than everyone, curly dark-brown tuft of hair, green short-sleeved top, purple shorts, ringed tail. Cute, confident, calm. Everyone else is an adult; only the kitten is a child.
+
+REALISM RULES: things move only because of the wind, a paw, the camel, or a splash. Nothing floats by itself except the robot.
+
+MUSIC: warm desert music (oud, frame drum) that becomes fast and bumpy during the gallop, then a magical shimmering harp when the oasis appears; camel grunts, "boing" bumps, a big splash, giggles.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.0s — WIDE: on the golden dune, Kim finally sits on the camel, very proud, chest out. The camel sniffs the air — sniff, sniff — its eyes light up, and it suddenly BOLTS into a gallop! Sand sprays behind it. Zouitina and the floating robot look on, surprised.
+
+SHOT 2 — 3.0-5.0s — CLOSE-UP of KIM bouncing wildly up and down on the galloping camel — boing, boing, boing — barely holding on, gat flapping, eyes huge, mouth wide open, whiskers flying.
+
+SHOT 3 — 5.0-7.5s — MEDIUM: the little KITTEN pops up cutely on the sand in front of the camel, calm and smiling, and raises one tiny paw with a soft "whoa, whoa" gesture. The camel digs in its feet and SCREECHES to a stop in a cloud of sand.
+
+SHOT 4 — 7.5-10.0s — Kim is launched off the camel by the sudden stop and flies in an arc. The camera follows him and REVEALS a beautiful hidden turquoise OASIS between the dunes: clear blue water, green palm trees, sparkling light. SPLASH! Kim lands in the water.
+
+SHOT 5 — 10.0-14.0s — WIDE then closer: the camel happily dips its head and drinks; Zouitina arrives and claps with joy, the robot floats beside her with the parasol, eyes in happy half-moons. Kim sits up in the shallow water, soaked, gat tilted — and the camel leans over and gives him a big friendly LICK on the cheek. Kim blinks, then breaks into a happy smile; the kitten gives a big thumbs-up. Hold this happy final picture in the golden sunset.
+
+Vertical 9:16, exactly 14 seconds, full frame with no black bars. Pixar-style 3D animation, cinematic golden-hour light, expressive faces. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
