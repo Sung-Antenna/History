@@ -469,3 +469,9 @@ Manus 프롬프트용 영어 묘사:
 - 프롬프트 `prompts/gaijeon20_desert_prince.txt`(단순화한 5장면판), 보드 `reference/board_gaijeon20_desert.jpg`. Manus 14.0s 원본, pinned 제목.
 - 사용자 선호: 장면 수 적게, 킴은 한복·갓 유지(왕자 변장 X).
 - 제목 「الجمل يختار! / The Camel's Choice! / 외전 · 낙타의 선택」
+
+### 외전 21 — 오아시스를 찾아서 (2026-12-28)
+- 프롬프트 `prompts/gaijeon21_oasis.txt`, 4칸 보드 `reference/board_gaijeon21_oasis.jpg`. 엑스트라 고양이 No.1이 꼬마 낙타 지킴이.
+- 원본 끝에서 낙타 핥기가 킴과 뽀뽀처럼 보임(사용자: 심각한 오류) → 12.54s(프레임 301)에서 영상 정지, 음악은 14s까지. **낙타 핥기는 볼만, 입 근처 접촉 금지**를 프롬프트에 명시할 것.
+- 원본 마지막 장면에 주이티나가 2명(낙타 뒤 왼쪽) — 그대로 둠.
+- 제목 「الطريق إلى الواحة! / Race to the Oasis! / 외전 · 오아시스를 찾아서」
