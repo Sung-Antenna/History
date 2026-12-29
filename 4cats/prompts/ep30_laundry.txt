@@ -1,0 +1,65 @@
+NEW TASK: create a brand-new VIDEO from scratch (moving pictures AND sound together, with lip-synced voices), as one single MP4 file. This is NOT an audio-only task and NOT an edit of a previous video.
+
+Generate exactly ONE video from the prompt below. Do not write a script, do not research, do not review, do not create extra files. Follow the shot list EXACTLY, second by second. The video MUST be a full 15 seconds long. The final gag (SHOT 6) MUST be included.
+
+REFERENCE: the attached image is a CHARACTER REFERENCE, not a scene. Copy the FACES, HAIR, glasses, jewelry, clothes, fur and sizes of CHAKILITA (far left), HABIBA (second from left), ZOUITINA (third from left) and KIM EXACTLY. IGNORE the small robot and the background: the robot is NOT in this video. Kim's Korean family is NOT in this video.
+
+EXACTLY FOUR CHARACTERS: Habiba, Zouitina, Chakilita and ONE Kim. Only ONE of each. Never duplicate any character.
+
+HOW TO TELL THE CHARACTERS APART (use the clothes color to identify who speaks):
+- RED = HABIBA (the mother): adult chubby orange female cat, long wavy BLACK hair, BROWN eyes, black round glasses, GOLD forehead jewelry, deep-RED velvet Moroccan kaftan with gold embroidery. Dramatic, bossy, warm funny faces.
+- GREEN = ZOUITINA: adult female orange cat, big curly AUBURN hair, BROWN eyes, gold earrings, emerald-GREEN kaftan with a gold belt. She NEVER speaks, only laughs.
+- PINK = CHAKILITA: adult female orange cat, long LIGHT-BROWN hair, GREEN eyes, round glasses, PINK sequined takchita. Calm, sarcastic.
+- BLUE = KIM (only ONE): adult chubby orange male tabby cat, forehead stripes, AMBER-GOLD eyes (NOT green), black Korean gat hat with ONE peacock feather and a colorful bead strap, bright blue hanbok jacket with a red ribbon, beige baggy trousers. Friendly, overconfident. SAME clothes in every shot.
+All four are ADULTS.
+
+COMEDY STYLE: slapstick cartoon comedy — big eyes, jaw drops, squash-and-stretch, snappy timing with a tiny pause before each surprise. Comedy never changes faces, clothes or the number of characters.
+
+THE MOST IMPORTANT RULE — ONE SPEAKER PER SHOT, AND THE VOICE MUST MATCH THE PICTURE: each line is heard ONLY while that speaker's own CLOSE-UP is on screen, with lip-sync. Never start a line before its speaker's close-up appears. Shots without a line have NO words at all.
+
+SPEAKING ORDER (exactly 4 lines):
+1) 0.2-3.2s    — HABIBA (red), close-up, Moroccan Darija
+2) 3.5-4.6s    — KIM (blue), close-up, KOREAN
+3) 8.1-10.4s   — HABIBA (red), close-up, Moroccan Darija
+4) 10.6-13.1s  — CHAKILITA (pink), close-up, Moroccan Darija
+
+LOCATION: ONE place only — a beautiful traditional Moroccan living room: zellige walls, low sofas with cushions, long curtains, a wooden door, two chairs, a low table with a silver teapot, ONE large brass chandelier, and a short indoor clothesline. NO text, numbers, signs or logos anywhere.
+
+REALISM RULES: clothes never fly or walk by themselves and are never empty walking outfits; they only move when a paw places them or when they fall by gravity. No mannequins.
+
+HOW TO SPEAK:
+- Moroccan Darija (Habiba, Chakilita): written in Latin letters exactly as it must be pronounced; capital letters show the stressed syllable; ' is the throat sound "ain". Say every word in this exact order. Natural, clear Casablanca family speech; NOT Modern Standard Arabic, NOT other dialects.
+- Korean (Kim): natural, clear, cheerful Korean.
+- The English in brackets is only the meaning and must NOT be spoken. No English, no voice-over translation. Keep the music very low under the dialogue.
+
+SHOT LIST:
+
+SHOT 1 — 0.0-3.4s — CLOSE-UP of HABIBA (red) pushing a big basket of clothes toward Kim, wagging a finger, looking to the RIGHT:
+0.2-3.2s — HABIBA: "KIM, NCHER LI-ya had l-HWAJ mez-YAN, w RDD ba-LEK tkhel-LTHOM!"
+[meaning: Kim, hang these clothes for me properly, and careful not to mix them up!]
+
+SHOT 2 — 3.4-4.8s — CLOSE-UP of KIM (blue) hugging the basket, a clothespin clipped on his ear without noticing, proud thumbs-up:
+3.5-4.6s — KIM (Korean): "네! 걱정 마세요!" (pronounced: "ne! geok-jeong ma-se-yo!")
+[meaning: Yes! Don't worry!]
+
+SHOT 3 — 4.8-7.8s — FAST, FUNNY, NO words, quick little cuts with a bouncy drum beat:
+  - the clothesline is already stuffed full;
+  - Kim hangs socks on the chair legs and shirts on the curtains;
+  - Kim very carefully clips ONE striped sock onto the spout of Habiba's precious silver TEAPOT and pats it, very satisfied;
+  - Kim looks UP at the chandelier, gets a brilliant idea (sparkly eyes), and hangs many socks and one LARGE pair of trousers on it. Zouitina laughs, holding her belly.
+
+SHOT 4 — 7.8-10.5s — CLOSE-UP of HABIBA (red). First (7.8-8.1s) she steps in and a single sock drops from above and lands across her glasses. Then, with the sock still hanging on her glasses, outraged, looking UP:
+8.1-10.4s — HABIBA: "ASH had-SHI a KIM? HTTA t-TRIYA nsher-TI FI-ha?!"
+[meaning: What is this, Kim? You even hung laundry on the chandelier?!]
+
+SHOT 5 — 10.5-13.2s — CLOSE-UP of CHAKILITA (pink), calm, a sarcastic smile to the camera, the laundry-covered living room blurred behind her:
+10.6-13.1s — CHAKILITA: "TLEB-na MNU yn-SHER l-HWAJ... DAR LI-na MA'-rad dyal l-mla-BES!"
+[meaning: We asked him to hang the laundry... he made us a clothing exhibition!]
+
+SHOT 6 — 13.2-15.0s — MEDIUM, NO words, Kim in the middle of the room directly UNDER the chandelier:
+  - 13.2-13.9s: Kim raises one paw with a clear VICTORY "V" sign and grins like a champion.
+  - 13.9-15.0s: the LARGE pair of trousers slips off the chandelier and FALLS straight onto his head — FLOMP! — covering his whole face, the two trouser legs hanging like giant bunny ears. He freezes, the "V" paw still in the air. Habiba and Zouitina stare with jaws dropped; Chakilita covers her mouth to hide a laugh. End immediately on this picture.
+
+Vertical 9:16, exactly 15 seconds, full frame with no black bars. High-quality cinematic Pixar-style 3D animated family comedy, warm light, expressive faces, accurate lip-sync. No subtitles, captions, titles, logos, watermarks or on-screen text anywhere.
+
+LANGUAGE RULES: Habiba and Chakilita speak Moroccan Darija only. Kim speaks Korean only, exactly the one line above. Zouitina never speaks. Only the 4 lines above, no extra dialogue.
