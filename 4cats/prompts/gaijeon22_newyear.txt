@@ -32,9 +32,13 @@ SHOT 2 — 3.0-5.0s — MEDIUM: Kim and Zouitina sit side by side on a mat of la
 SHOT 3 — 5.0-7.0s — MEDIUM from the front: a bright shooting star streaks by. Kim and Zouitina gasp and point up, their eyes full of starlight.
 
 SHOT 4 — 7.0-13.0s — ONE LOCKED, COMPLETELY STILL WIDE SHOT (the camera does NOT move or zoom at all until the end). Low horizon: the dunes, oasis and the friends seen from behind are small, only in the BOTTOM third of the frame. The TOP two thirds are open, starry night sky.
-  - 7.0-10.0s: the stars twinkle brighter and brighter, shimmering with excitement. The sky on the LEFT and CENTER stays open and calm.
-  - 10.0-11.0s: the ROBOT suddenly leaps up from the ground on the RIGHT side of the frame, high into the sky, holding one long sparkling firework stick above its head.
-  - 11.0-12.0s: flying on the RIGHT side, the robot draws ONE straight VERTICAL line of golden sparks from TOP to BOTTOM with the sparkler, then stops just below the end of the line, leaving a small gap, so that the line and the robot together look like a giant exclamation mark "!". The golden line stays glowing.
-  - 12.0-13.0s: the robot holds perfectly still as the dot, eyes in happy half-moons; small colorful fireworks bloom near the edges; Kim and Zouitina jump up cheering, the camel wakes with huge surprised eyes. Hold this final picture.
+
+LAYOUT OF THE SKY (very important): imagine the frame split into a LEFT THREE QUARTERS and a narrow RIGHT QUARTER. The ROBOT, its sparkler and its golden line stay ONLY in the RIGHT QUARTER, near the right edge. The robot NEVER enters or crosses the center or the left.
+  - 7.0-10.0s: the stars twinkle brighter and brighter. The whole LEFT and CENTER sky stays empty and calm: no robot, no lines, no fireworks there.
+  - 10.0-11.0s: the ROBOT leaps straight UP from the ground at the FAR RIGHT of the frame (about 80% of the way from left to right), holding one long sparkling firework stick above its head.
+  - 11.0-12.0s: staying at the FAR RIGHT, the robot draws ONE straight VERTICAL line of golden sparks from TOP to BOTTOM (no curve, no arc, no loop), then stops just below the end of the line, leaving a small gap, so the line and the robot together look like a giant exclamation mark "!" on the RIGHT side of the sky. The golden line stays glowing.
+  - 12.0-13.0s: the robot holds perfectly still as the dot, eyes in happy half-moons; small fireworks bloom ONLY along the very top and the far right edge, never in the center-left; the friends jump up cheering, the camel looks up with huge surprised eyes. Hold this final picture.
+
+ONLY ONE of each friend all the way to the last frame: exactly one green-kaftan cat, one blue-hanbok cat, one kitten, one camel, one robot. The warm lantern stays where it is.
 
 Vertical 9:16, exactly 13 seconds, full frame with no black bars. Pixar-style 3D animation, magical night lighting. No subtitles, captions, titles, logos, watermarks, numbers or on-screen text anywhere.
