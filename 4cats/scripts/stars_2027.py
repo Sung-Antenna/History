@@ -102,6 +102,11 @@ enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_f
 for i, f in enumerate(frames(src)):
     t = i/FPS
     if t >= T_PATCH: f = Image.composite(matched(f), f, mask)
-    if t >= T_START: f = ImageChops.screen(f, overlay(t))
+    if t >= T_START:
+        lay = overlay(t)
+        # soft dark halo so the digits stay readable in front of the fireworks
+        halo = lay.convert('L').filter(ImageFilter.GaussianBlur(9)).point(lambda v: min(150, int(v*2.6*ease((t-10.4)/0.6))))
+        f = Image.composite(Image.new('RGB', (W, H), (6, 14, 44)), f, halo)
+        f = ImageChops.screen(f, lay)
     enc.stdin.write(f.tobytes())
 enc.stdin.close(); enc.wait()
